@@ -1,0 +1,45 @@
+[project]
+name = "africa-platform"
+version = "1.0.0"
+description = "Plateforme d'analyse financière pour les marchés africains"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "statsmodels>=0.14",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "reportlab>=4.2",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "alembic>=1.13",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+openbb = [
+    "openbb>=4.3.0",
+    "openbb-yfinance",
+    "openbb-imf",
+    "openbb-ecb",
+    "openbb-econdb",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+africa-platform = "src.main_analysis:main"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

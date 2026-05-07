@@ -1,0 +1,802 @@
+[
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2025",
+    "value": 81.2430252454858,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2024",
+    "value": 81.2430252454858,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2023",
+    "value": 68.2303947936909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2022",
+    "value": 68.2303947936909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2021",
+    "value": 68.2303947936909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2020",
+    "value": 57.7175264186459,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2019",
+    "value": 57.7175264186459,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2018",
+    "value": 57.7175264186459,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2017",
+    "value": 57.7175264186459,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2016",
+    "value": 40.5057942389551,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2025",
+    "value": 90.1199173733613,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2024",
+    "value": 90.1199173733613,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2023",
+    "value": 79.1951576168317,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2022",
+    "value": 79.1951576168317,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2021",
+    "value": 79.1951576168317,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2020",
+    "value": 81.5675646333189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2019",
+    "value": 81.5675646333189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2018",
+    "value": 81.5675646333189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2017",
+    "value": 81.5675646333189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2016",
+    "value": 74.6578329382712,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2025",
+    "value": 63.2613514491542,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2024",
+    "value": 63.2613514491542,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2023",
+    "value": 45.3166327186278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2022",
+    "value": 45.3166327186278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2021",
+    "value": 45.3166327186278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2020",
+    "value": 39.6668586884669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2019",
+    "value": 39.6668586884669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2018",
+    "value": 39.6668586884669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2017",
+    "value": 39.6668586884669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2016",
+    "value": 44.4419846566021,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2025",
+    "value": 76.4609257473503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2024",
+    "value": 76.4609257473503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2023",
+    "value": 55.9644071481718,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2022",
+    "value": 55.9644071481718,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2021",
+    "value": 55.9644071481718,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2020",
+    "value": 42.3440153574227,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2019",
+    "value": 42.3440153574227,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2018",
+    "value": 42.3440153574227,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2017",
+    "value": 42.3440153574227,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2016",
+    "value": 15.4245720927038,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2025",
+    "value": 81.1259662052011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2024",
+    "value": 81.1259662052011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2023",
+    "value": 85.378111952418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2022",
+    "value": 85.378111952418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2021",
+    "value": 85.378111952418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2020",
+    "value": 69.2184941645761,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2019",
+    "value": 69.2184941645761,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2018",
+    "value": 69.2184941645761,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2017",
+    "value": 69.2184941645761,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "FX.OWN.TOTL.ZS",
+      "value": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2016",
+    "value": 70.3174554981439,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  }
+]

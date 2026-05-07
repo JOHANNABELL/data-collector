@@ -1,0 +1,7 @@
+{
+  "data": "   symbol             name stock_exchange  ... shares_implied_outstanding dividend_yield   beta\n0  NPN.JO  Naspers Limited            JNB  ...                  761745176           0.57  0.733\n\n[1 rows x 21 columns]",
+  "records_count": 1,
+  "status": "SUCCESS",
+  "duration_ms": 2212,
+  "source": "openbb_yfinance"
+}

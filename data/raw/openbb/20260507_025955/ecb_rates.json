@@ -1,0 +1,7 @@
+{
+  "data": "   index ECBCurrencyReferenceRatesData\n0   date                    2026-05-06\n1    EUR                           1.0\n2    USD                        1.1762\n3    JPY                        183.74\n4    CZK                         24.34\n5    DKK                        7.4725\n6    GBP                        0.8637\n7    HUF                        359.15\n8    PLN                         4.233\n9    RON                        5.2598\n10   SEK                       10.8335\n11   CHF                        0.9165\n12   ISK                         143.6\n13   NOK                        10.898\n14   TRY                       53.1933\n15   AUD                        1.6238\n16   BRL                        5.7742\n17   CAD                        1.5999\n18   CNY                        8.0113\n19   HKD                        9.2163\n20   IDR                      20381.49\n21   ILS                         3.418\n22   INR                      111.2865\n23   KRW                       1703.26\n24   MXN                       20.3017\n25   MYR                        4.6166\n26   NZD                        1.9713\n27   PHP                        71.463\n28   SGD                        1.4917\n29   THB                        37.856\n30   ZAR                       19.2959",
+  "records_count": 31,
+  "status": "SUCCESS",
+  "duration_ms": 1480,
+  "source": "openbb_ecb"
+}

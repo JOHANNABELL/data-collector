@@ -1,0 +1,962 @@
+[
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2025",
+    "value": 14.1819416666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2024",
+    "value": 14.1819416666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2023",
+    "value": 11.0204083333333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2022",
+    "value": 8.2724,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2021",
+    "value": 5.8057,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2020",
+    "value": 5.59570833333333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2019",
+    "value": 5.21736666666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2018",
+    "value": 4.585325,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2017",
+    "value": 4.35053333333333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2016",
+    "value": 3.90981666666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2015",
+    "value": 3.71464166666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2014",
+    "value": 2.896575,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2013",
+    "value": 1.98135,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2012",
+    "value": 1.82486666666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2011",
+    "value": 1.520625,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2025",
+    "value": 134.822483279332,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2024",
+    "value": 134.822483279332,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2023",
+    "value": 139.846383759617,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2022",
+    "value": 117.865989201682,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2021",
+    "value": 109.637746592367,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2020",
+    "value": 106.450780158517,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2019",
+    "value": 101.99129838935,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2018",
+    "value": 101.301574049018,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2017",
+    "value": 103.410004519014,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2016",
+    "value": 101.504369498594,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2015",
+    "value": 98.1784533265271,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2014",
+    "value": 87.9221638089727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2013",
+    "value": 86.1228788982654,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2012",
+    "value": 84.5296017573529,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2011",
+    "value": 88.8107699710456,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2025",
+    "value": 1478.96519740023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2024",
+    "value": 1478.96519740023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2023",
+    "value": 645.194067883201,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2022",
+    "value": 425.979158066857,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2021",
+    "value": 401.152029220779,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2020",
+    "value": 358.810797258297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2019",
+    "value": 306.920951495222,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2018",
+    "value": 306.083688245234,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2017",
+    "value": 305.790109160005,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2016",
+    "value": 253.492,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2015",
+    "value": 192.440333333333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2014",
+    "value": 158.552641666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2013",
+    "value": 157.311666666667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2012",
+    "value": 157.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2011",
+    "value": 153.8625,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2025",
+    "value": 18.3286575505,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2024",
+    "value": 18.3286575505,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2023",
+    "value": 18.4502441785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2022",
+    "value": 16.3558534845,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2021",
+    "value": 14.7786782139167,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2020",
+    "value": 16.4591053903333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2019",
+    "value": 14.4484270548333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2018",
+    "value": 13.2339264715833,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2017",
+    "value": 13.3238014244992,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2016",
+    "value": 14.7096108855267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2015",
+    "value": 12.7589308811644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2014",
+    "value": 10.8526555687831,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2013",
+    "value": 9.65505606913526,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2012",
+    "value": 8.20996862659332,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  },
+  {
+    "indicator": {
+      "id": "PA.NUS.FCRF",
+      "value": "Official exchange rate (LCU per US$, period average)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2011",
+    "value": 7.26113213232735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 2
+  }
+]

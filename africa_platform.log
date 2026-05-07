@@ -1,0 +1,518 @@
+2026-05-06 02:55:40,459 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-06 02:55:43,484 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:43,485 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 1956ms
+2026-05-06 02:55:44,199 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:44,200 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 714ms
+2026-05-06 02:55:47,520 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:47,521 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 3311ms
+2026-05-06 02:55:48,823 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:48,824 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 1302ms
+2026-05-06 02:55:51,307 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-06 02:55:51,308 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 2483ms
+2026-05-06 02:55:51,958 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:52,536 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-06 02:55:52,824 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 1516ms
+2026-05-06 02:55:53,401 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:53,976 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-06 02:55:54,281 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 1456ms
+2026-05-06 02:55:55,275 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:56,397 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-06 02:55:57,023 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-06 02:55:57,023 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 2742ms
+2026-05-06 02:55:57,787 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:58,456 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-06 02:55:58,768 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 1744ms
+2026-05-06 02:55:59,509 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:55:59,808 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 1040ms
+2026-05-06 02:56:00,715 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:56:00,716 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 907ms
+2026-05-06 02:56:01,476 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-06 02:56:02,331 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-06 02:56:02,707 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 1991ms
+2026-05-06 02:56:02,708 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-06 02:57:04,292 — africa_platform — INFO — ═══ Analyse des corrélations ═══
+2026-05-06 02:57:04,866 — africa_platform — ERROR — Erreur chargement données: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-06 02:57:04,866 — africa_platform — INFO — Corrélations significatives: 0
+2026-05-06 02:57:04,866 — africa_platform — WARNING — Aucune corrélation calculée — rapport avec sections vides
+2026-05-06 02:57:04,891 — src.report_generator — INFO — Rapport PDF généré: reports/correlation_report_20260506_025704.pdf
+2026-05-06 02:57:04,892 — africa_platform — INFO — Rapport généré: reports/correlation_report_20260506_025704.pdf
+2026-05-07 01:01:25,459 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:01:31,105 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:01:31,109 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 1195ms
+2026-05-07 01:01:31,708 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:01:31,711 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 602ms
+2026-05-07 01:02:01,718 — src.collectors.worldbank — ERROR — [WB] Multi-indicateurs simultanés: ERREUR — 
+2026-05-07 01:02:02,315 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:02,317 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 599ms
+2026-05-07 01:02:04,504 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:02:04,507 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 2190ms
+2026-05-07 01:02:05,223 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 400 Bad Request"
+2026-05-07 01:02:05,225 — src.collectors.worldbank — ERROR — [WB] Réserves de change — Afrique: ERREUR — Client error '400 Bad Request' for url 'https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 01:02:06,134 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:06,561 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:02:06,563 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 1336ms
+2026-05-07 01:02:07,189 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:07,531 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:02:07,941 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:02:07,944 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 1380ms
+2026-05-07 01:02:08,874 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:09,462 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:02:09,464 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 1519ms
+2026-05-07 01:02:09,808 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:09,811 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 347ms
+2026-05-07 01:02:10,166 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:10,168 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 356ms
+2026-05-07 01:02:11,168 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:02:11,504 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:02:11,507 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 1339ms
+2026-05-07 01:02:11,508 — africa_platform — INFO — World Bank: 488 enregistrements collectés
+2026-05-07 01:02:30,210 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:02:30,211 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,216 — africa_platform — INFO — Nettoyé WB/Country — Nigeria: 0 lignes
+2026-05-07 01:02:30,657 — africa_platform — INFO — Nettoyé WB/Multi-pays africains — PIB: 50 lignes
+2026-05-07 01:02:30,809 — africa_platform — INFO — Nettoyé WB/Gapfill — CPI multi-pays: 21 lignes
+2026-05-07 01:02:30,810 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,810 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,810 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,810 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,811 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,812 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:02:30,812 — africa_platform — INFO — Nettoyé WB/Documents — marchés financiers Nigeria: 0 lignes
+2026-05-07 01:02:31,069 — africa_platform — INFO — Nettoyé WB/Taux de change officiel — cross-validation: 60 lignes
+2026-05-07 01:02:31,514 — africa_platform — INFO — Nettoyé WB/IDE entrants — flux capitaux Afrique: 120 lignes
+2026-05-07 01:02:31,776 — africa_platform — INFO — Nettoyé WB/Taux d'intérêt réel — différentiel: 60 lignes
+2026-05-07 01:02:31,906 — africa_platform — INFO — Nettoyé WB/Rente pétrolière Nigeria — proxy pétrole: 25 lignes
+2026-05-07 01:02:32,107 — africa_platform — INFO — Nettoyé WB/Bancarisation mobile — maturité marchés: 50 lignes
+2026-05-07 01:02:32,526 — africa_platform — INFO — Nettoyé WB/Accès internet — proxy digitalisation: 90 lignes
+2026-05-07 01:02:32,527 — africa_platform — INFO — Données collectées et insérées pour worldbank
+2026-05-07 01:06:02,028 — africa_platform — INFO — ═══ Collecte FCS API ═══
+2026-05-07 01:06:04,427 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/latest?symbol=USDNGN%2CUSDXOF%2CUSDZAR%2CUSDKES%2CUSDGHS%2CUSDMAD%2CUSDEGP&period=1d&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:06:04,432 — src.collectors.fcs_collector — INFO — [FCS] Forex Latest — African pairs: 11 records en 1282ms
+2026-05-07 01:06:04,632 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 400 Bad Request"
+2026-05-07 01:06:04,634 — src.collectors.fcs_collector — ERROR — [FCS] Forex History — NGN/USD daily: ERREUR — Client error '400 Bad Request' for url 'https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 01:06:04,832 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/converter?pair1=USD&pair2=NGN&amount=1000&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:06:04,834 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:06:04,834 — src.collectors.fcs_collector — INFO — [FCS] Currency Converter — USD to NGN: 0 records en 199ms
+2026-05-07 01:06:05,031 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/profile?symbol=NGN&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:06:05,033 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:06:05,033 — src.collectors.fcs_collector — INFO — [FCS] Currency Profile — NGN: 0 records en 198ms
+2026-05-07 01:06:05,231 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/list?country=nigeria&per_page=50&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:06:05,233 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:06:05,233 — src.collectors.fcs_collector — INFO — [FCS] Stock List — Nigeria: 0 records en 200ms
+2026-05-07 01:06:05,431 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/indices?country=nigeria&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:06:05,432 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:06:05,432 — src.collectors.fcs_collector — INFO — [FCS] Stock Indices — Nigeria: 0 records en 199ms
+2026-05-07 01:06:05,433 — africa_platform — INFO — FCS: 11 enregistrements collectés
+2026-05-07 01:06:07,332 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:06:07,334 — africa_platform — INFO — Nettoyé FCS/Forex Latest — African pairs: 11 records
+2026-05-07 01:06:07,335 — africa_platform — INFO — Données collectées et insérées pour fcs
+2026-05-07 01:07:18,690 — africa_platform — INFO — ═══ Collecte OpenBB ═══
+2026-05-07 01:07:19,595 — src.collectors.openbb_collector — WARNING — OpenBB SDK non disponible — collecteur désactivé
+2026-05-07 01:07:19,595 — africa_platform — WARNING — OpenBB SDK non disponible — collecte ignorée
+2026-05-07 01:07:20,160 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:07:20,160 — africa_platform — WARNING — Aucune donnée collectée à nettoyer
+2026-05-07 01:07:20,160 — africa_platform — INFO — Données collectées et insérées pour openbb
+2026-05-07 01:19:24,088 — africa_platform — INFO — ═══ Collecte OpenBB ═══
+2026-05-07 01:20:24,415 — src.collectors.openbb_collector — INFO — OpenBB SDK initialisé avec succès
+2026-05-07 01:20:24,464 — africa_platform — INFO — OpenBB: collecte terminée
+2026-05-07 01:20:26,955 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:20:26,955 — africa_platform — INFO — Données collectées et insérées pour openbb
+2026-05-07 01:22:12,253 — africa_platform — INFO — ═══ Collecte OpenBB ═══
+2026-05-07 01:22:27,475 — src.collectors.openbb_collector — INFO — OpenBB SDK initialisé avec succès
+2026-05-07 01:23:03,350 — africa_platform — INFO — OpenBB: collecte terminée
+2026-05-07 01:23:04,124 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:23:04,124 — africa_platform — INFO — Données collectées et insérées pour openbb
+2026-05-07 01:24:54,547 — africa_platform — INFO — ═══ Analyse des corrélations ═══
+2026-05-07 01:24:55,971 — africa_platform — INFO — Corrélations significatives: 0
+2026-05-07 01:24:55,971 — africa_platform — WARNING — Aucune corrélation calculée — rapport avec sections vides
+2026-05-07 01:24:57,105 — src.report_generator — INFO — Rapport PDF généré: reports/correlation_report_20260507_012455.pdf
+2026-05-07 01:24:57,105 — africa_platform — INFO — Rapport généré: reports/correlation_report_20260507_012455.pdf
+2026-05-07 01:29:46,130 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:29:49,339 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:49,343 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 755ms
+2026-05-07 01:29:49,597 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:49,599 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 255ms
+2026-05-07 01:29:49,675 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:49,678 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 78ms
+2026-05-07 01:29:49,939 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:49,941 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 262ms
+2026-05-07 01:29:50,878 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:29:50,883 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 941ms
+2026-05-07 01:29:51,700 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:52,309 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:29:52,313 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 1430ms
+2026-05-07 01:29:52,398 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:52,471 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:29:52,473 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 159ms
+2026-05-07 01:29:52,714 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:52,921 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,011 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,013 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 539ms
+2026-05-07 01:29:53,094 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,330 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,333 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 319ms
+2026-05-07 01:29:53,538 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,540 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 206ms
+2026-05-07 01:29:53,627 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,628 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 88ms
+2026-05-07 01:29:53,739 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,946 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:29:53,948 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 319ms
+2026-05-07 01:29:53,950 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:29:55,690 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:29:55,690 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:29:55,693 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:43:12,652 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:43:14,151 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:14,156 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 325ms
+2026-05-07 01:43:14,220 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:14,225 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 67ms
+2026-05-07 01:43:14,283 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:14,287 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 61ms
+2026-05-07 01:43:14,342 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:14,345 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 58ms
+2026-05-07 01:43:14,956 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 500 Internal Server Error"
+2026-05-07 01:43:14,958 — src.collectors.worldbank — ERROR — [WB] Documents — marchés financiers Nigeria: ERREUR — Server error '500 Internal Server Error' for url 'https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+2026-05-07 01:43:15,400 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:15,459 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:43:15,463 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 504ms
+2026-05-07 01:43:15,515 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:15,832 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:43:15,835 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 372ms
+2026-05-07 01:43:15,892 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:15,955 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,019 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,022 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 186ms
+2026-05-07 01:43:16,078 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,140 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,143 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 120ms
+2026-05-07 01:43:16,203 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,205 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 60ms
+2026-05-07 01:43:16,264 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,267 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 60ms
+2026-05-07 01:43:16,316 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,371 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:43:16,373 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 106ms
+2026-05-07 01:43:16,375 — africa_platform — INFO — World Bank: 572 enregistrements collectés
+2026-05-07 01:43:17,642 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:43:17,643 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:43:17,646 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:47:01,341 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:47:02,384 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:02,387 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 141ms
+2026-05-07 01:47:02,443 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:02,445 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 57ms
+2026-05-07 01:47:02,508 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:02,512 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 66ms
+2026-05-07 01:47:02,575 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:02,578 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 65ms
+2026-05-07 01:47:03,120 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,123 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 544ms
+2026-05-07 01:47:03,184 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,245 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,247 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 124ms
+2026-05-07 01:47:03,303 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,364 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,367 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 119ms
+2026-05-07 01:47:03,424 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,487 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,556 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,557 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 190ms
+2026-05-07 01:47:03,608 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,663 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,665 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 107ms
+2026-05-07 01:47:03,715 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,717 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 52ms
+2026-05-07 01:47:03,776 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,778 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 60ms
+2026-05-07 01:47:03,834 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,887 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:47:03,890 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 112ms
+2026-05-07 01:47:03,892 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:47:05,671 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:47:05,671 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:47:05,671 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:47:06,156 — africa_platform — INFO — ═══ Collecte FCS API ═══
+2026-05-07 01:47:08,615 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/latest?symbol=USDNGN%2CUSDXOF%2CUSDZAR%2CUSDKES%2CUSDGHS%2CUSDMAD%2CUSDEGP&period=1d&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:47:08,618 — src.collectors.fcs_collector — INFO — [FCS] Forex Latest — African pairs: 11 records en 1173ms
+2026-05-07 01:47:08,822 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 400 Bad Request"
+2026-05-07 01:47:08,825 — src.collectors.fcs_collector — ERROR — [FCS] Forex History — NGN/USD daily: ERREUR — Client error '400 Bad Request' for url 'https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 01:47:09,036 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/converter?pair1=USD&pair2=NGN&amount=1000&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:47:09,038 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:47:09,038 — src.collectors.fcs_collector — INFO — [FCS] Currency Converter — USD to NGN: 0 records en 213ms
+2026-05-07 01:47:09,241 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/profile?symbol=NGN&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:47:09,244 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:47:09,244 — src.collectors.fcs_collector — INFO — [FCS] Currency Profile — NGN: 0 records en 205ms
+2026-05-07 01:47:09,454 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/list?country=nigeria&per_page=50&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:47:09,457 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:47:09,457 — src.collectors.fcs_collector — INFO — [FCS] Stock List — Nigeria: 0 records en 212ms
+2026-05-07 01:47:09,658 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/indices?country=nigeria&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:47:09,660 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:47:09,661 — src.collectors.fcs_collector — INFO — [FCS] Stock Indices — Nigeria: 0 records en 203ms
+2026-05-07 01:47:09,662 — africa_platform — INFO — FCS: 11 enregistrements collectés
+2026-05-07 01:47:10,412 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:47:10,601 — africa_platform — INFO — Inséré FCS/Forex Latest — African pairs: 11 lignes en BDD
+2026-05-07 01:48:11,289 — africa_platform — INFO — ═══ Collecte OpenBB ═══
+2026-05-07 01:48:21,910 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:48:23,706 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:23,709 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 300ms
+2026-05-07 01:48:23,774 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:23,779 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 68ms
+2026-05-07 01:48:23,849 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:23,854 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 74ms
+2026-05-07 01:48:23,925 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:23,928 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 73ms
+2026-05-07 01:48:24,836 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:48:24,840 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 911ms
+2026-05-07 01:48:24,922 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,004 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,008 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 167ms
+2026-05-07 01:48:25,090 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,413 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,416 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 407ms
+2026-05-07 01:48:25,491 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,570 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,650 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,653 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 236ms
+2026-05-07 01:48:25,717 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,805 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,809 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 155ms
+2026-05-07 01:48:25,874 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,877 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 68ms
+2026-05-07 01:48:25,955 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:25,959 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 81ms
+2026-05-07 01:48:26,033 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:26,102 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:26,107 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 147ms
+2026-05-07 01:48:26,109 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:48:27,828 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:48:27,828 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:48:27,829 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:48:28,293 — src.collectors.openbb_collector — INFO — OpenBB SDK initialisé avec succès
+2026-05-07 01:48:47,632 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:48:48,875 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:48,880 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 186ms
+2026-05-07 01:48:48,960 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:48,964 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 82ms
+2026-05-07 01:48:49,035 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,039 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 74ms
+2026-05-07 01:48:49,109 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,111 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 71ms
+2026-05-07 01:48:49,156 — africa_platform — INFO — OpenBB: collecte terminée
+2026-05-07 01:48:49,164 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:48:49,657 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,660 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 548ms
+2026-05-07 01:48:49,738 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,826 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,829 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 169ms
+2026-05-07 01:48:49,899 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,979 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:49,982 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 152ms
+2026-05-07 01:48:50,094 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,172 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,258 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,262 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 279ms
+2026-05-07 01:48:50,338 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,413 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,416 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 153ms
+2026-05-07 01:48:50,475 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,478 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 61ms
+2026-05-07 01:48:50,566 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,569 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 91ms
+2026-05-07 01:48:50,667 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,764 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:48:50,766 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 197ms
+2026-05-07 01:48:50,768 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:48:52,425 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:48:52,426 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:48:52,426 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:49:23,370 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:49:24,494 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:24,496 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 210ms
+2026-05-07 01:49:24,553 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:24,556 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 58ms
+2026-05-07 01:49:24,619 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:24,622 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 66ms
+2026-05-07 01:49:24,700 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:24,704 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 81ms
+2026-05-07 01:49:25,242 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,246 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 541ms
+2026-05-07 01:49:25,310 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,393 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,396 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 150ms
+2026-05-07 01:49:25,457 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,526 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,528 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 131ms
+2026-05-07 01:49:25,599 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,671 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,744 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,747 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 218ms
+2026-05-07 01:49:25,838 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,966 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:49:25,969 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 221ms
+2026-05-07 01:49:26,029 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:26,033 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 64ms
+2026-05-07 01:49:26,091 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:26,093 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 59ms
+2026-05-07 01:49:26,170 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:49:26,239 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:49:26,242 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 148ms
+2026-05-07 01:49:26,245 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:49:28,268 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:49:28,268 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:28,269 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:49:28,590 — africa_platform — INFO — Création automatique du pays manquant: CMR
+2026-05-07 01:49:28,604 — africa_platform — INFO — Création automatique du pays manquant: GHA
+2026-05-07 01:49:28,610 — africa_platform — INFO — Création automatique du pays manquant: KEN
+2026-05-07 01:49:28,618 — africa_platform — INFO — Création automatique du pays manquant: NGA
+2026-05-07 01:49:28,625 — africa_platform — INFO — Création automatique du pays manquant: ZAF
+2026-05-07 01:49:29,307 — africa_platform — INFO — Inséré WB/Multi-pays africains — PIB: 50 lignes en BDD
+2026-05-07 01:49:29,380 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2024-12-31: 252261880141.151 → 33.2420966545406 (-100.00%)
+2026-05-07 01:49:29,393 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2023-12-31: 487387801880.597 → 24.659550203114 (-100.00%)
+2026-05-07 01:49:29,403 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2022-12-31: 646950257577.814 → 18.8471877843274 (-100.00%)
+2026-05-07 01:49:29,412 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2021-12-31: 609147716972.859 → 16.9528457221608 (-100.00%)
+2026-05-07 01:49:29,423 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2020-12-31: 598586817819.073 → 13.2460234276597 (-100.00%)
+2026-05-07 01:49:29,433 — src.cleaner — INFO — Révision WB détectée: ZAF/NY.GDP.MKTP.CD 2024-12-31: 401144998373.585 → 4.36115246518962 (-100.00%)
+2026-05-07 01:49:29,445 — src.cleaner — INFO — Révision WB détectée: ZAF/NY.GDP.MKTP.CD 2023-12-31: 381440724491.232 → 6.0752438457966 (-100.00%)
+2026-05-07 01:49:29,456 — src.cleaner — INFO — Révision WB détectée: ZAF/NY.GDP.MKTP.CD 2022-12-31: 407596043067.885 → 7.03987272546482 (-100.00%)
+2026-05-07 01:49:29,465 — src.cleaner — INFO — Révision WB détectée: ZAF/NY.GDP.MKTP.CD 2021-12-31: 419986284375.368 → 4.61874544887136 (-100.00%)
+2026-05-07 01:49:29,474 — src.cleaner — INFO — Révision WB détectée: ZAF/NY.GDP.MKTP.CD 2020-12-31: 337974655408.055 → 3.23238831615113 (-100.00%)
+2026-05-07 01:49:29,652 — africa_platform — INFO — Inséré WB/Multi-indicateurs simultanés: 20 lignes en BDD
+2026-05-07 01:49:29,989 — africa_platform — INFO — Inséré WB/Gapfill — CPI multi-pays: 21 lignes en BDD
+2026-05-07 01:49:29,990 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,990 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,990 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,990 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,991 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,991 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,991 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,991 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,991 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,992 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,992 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:49:29,992 — africa_platform — INFO — Inséré WB/Documents — marchés financiers Nigeria: 0 lignes en BDD
+2026-05-07 01:49:30,338 — africa_platform — INFO — Création automatique du pays manquant: SEN
+2026-05-07 01:49:30,822 — africa_platform — INFO — Inséré WB/Réserves de change — Afrique: 75 lignes en BDD
+2026-05-07 01:49:31,366 — africa_platform — INFO — Inséré WB/Taux de change officiel — cross-validation: 60 lignes en BDD
+2026-05-07 01:49:31,866 — africa_platform — INFO — Création automatique du pays manquant: CIV
+2026-05-07 01:49:32,742 — africa_platform — INFO — Inséré WB/IDE entrants — flux capitaux Afrique: 120 lignes en BDD
+2026-05-07 01:49:33,432 — africa_platform — INFO — Inséré WB/Taux d'intérêt réel — différentiel: 60 lignes en BDD
+2026-05-07 01:49:33,778 — africa_platform — INFO — Inséré WB/Rente pétrolière Nigeria — proxy pétrole: 25 lignes en BDD
+2026-05-07 01:49:34,285 — africa_platform — INFO — Inséré WB/Bancarisation mobile — maturité marchés: 50 lignes en BDD
+2026-05-07 01:49:35,203 — africa_platform — INFO — Inséré WB/Accès internet — proxy digitalisation: 90 lignes en BDD
+2026-05-07 01:49:35,203 — africa_platform — INFO — Données collectées et insérées pour worldbank
+2026-05-07 01:51:21,744 — africa_platform — INFO — ═══ Collecte World Bank ═══
+2026-05-07 01:51:22,899 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA?format=json&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:22,902 — src.collectors.worldbank — INFO — [WB] Country — Nigeria: 1 enregistrements en 180ms
+2026-05-07 01:51:22,984 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;CMR/indicator/NY.GDP.MKTP.CD?format=json&mrv=10&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:22,987 — src.collectors.worldbank — INFO — [WB] Multi-pays africains — PIB: 50 enregistrements en 84ms
+2026-05-07 01:51:23,073 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF/indicator/NY.GDP.MKTP.CD;FP.CPI.TOTL.ZG?format=json&source=2&mrv=5&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:23,076 — src.collectors.worldbank — INFO — [WB] Multi-indicateurs simultanés: 20 enregistrements en 88ms
+2026-05-07 01:51:23,138 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;GHA;CMR/indicator/FP.CPI.TOTL.ZG?format=json&mrv=7&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:23,142 — src.collectors.worldbank — INFO — [WB] Gapfill — CPI multi-pays: 21 enregistrements en 65ms
+2026-05-07 01:51:23,711 — httpx — INFO — HTTP Request: GET https://search.worldbank.org/api/v3/wds?format=json&qterm=nigeria+stock+market&rows=10&fl=docdt%2Cdisplay_title%2Cpdfurl "HTTP/1.1 200 OK"
+2026-05-07 01:51:23,739 — src.collectors.worldbank — INFO — [WB] Documents — marchés financiers Nigeria: 11 enregistrements en 596ms
+2026-05-07 01:51:23,865 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:23,955 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FI.RES.TOTL.CD?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:51:23,959 — src.collectors.worldbank — INFO — [WB] Réserves de change — Afrique: 75 enregistrements en 206ms
+2026-05-07 01:51:24,039 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,124 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/PA.NUS.FCRF?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,127 — src.collectors.worldbank — INFO — [WB] Taux de change officiel — cross-validation: 60 enregistrements en 167ms
+2026-05-07 01:51:24,201 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,279 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,349 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;SEN;KEN;CIV/indicator/BX.KLT.DINV.CD.WD?format=json&mrv=20&gapfill=Y&page=3 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,351 — src.collectors.worldbank — INFO — [WB] IDE entrants — flux capitaux Afrique: 120 enregistrements en 223ms
+2026-05-07 01:51:24,434 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,487 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN/indicator/FR.INR.RINR?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,491 — src.collectors.worldbank — INFO — [WB] Taux d'intérêt réel — différentiel: 60 enregistrements en 139ms
+2026-05-07 01:51:24,593 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA/indicator/NY.GDP.PETR.RT.ZS?format=json&mrv=25&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,596 — src.collectors.worldbank — INFO — [WB] Rente pétrolière Nigeria — proxy pétrole: 25 enregistrements en 103ms
+2026-05-07 01:51:24,669 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN/indicator/FX.OWN.TOTL.ZS?format=json&mrv=10&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,672 — src.collectors.worldbank — INFO — [WB] Bancarisation mobile — maturité marchés: 50 enregistrements en 75ms
+2026-05-07 01:51:24,754 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=1 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,845 — httpx — INFO — HTTP Request: GET https://api.worldbank.org/v2/country/NGA;ZAF;GHA;KEN;SEN;CIV/indicator/IT.NET.USER.ZS?format=json&mrv=15&gapfill=Y&page=2 "HTTP/1.1 200 OK"
+2026-05-07 01:51:24,849 — src.collectors.worldbank — INFO — [WB] Accès internet — proxy digitalisation: 90 enregistrements en 176ms
+2026-05-07 01:51:24,852 — africa_platform — INFO — World Bank: 583 enregistrements collectés
+2026-05-07 01:51:24,853 — africa_platform — INFO — ═══ Collecte FCS API ═══
+2026-05-07 01:51:26,029 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/latest?symbol=USDNGN%2CUSDXOF%2CUSDZAR%2CUSDKES%2CUSDGHS%2CUSDMAD%2CUSDEGP&period=1d&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:51:26,040 — src.collectors.fcs_collector — INFO — [FCS] Forex Latest — African pairs: 11 records en 647ms
+2026-05-07 01:51:26,241 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 400 Bad Request"
+2026-05-07 01:51:26,243 — src.collectors.fcs_collector — ERROR — [FCS] Forex History — NGN/USD daily: ERREUR — Client error '400 Bad Request' for url 'https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 01:51:26,438 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/converter?pair1=USD&pair2=NGN&amount=1000&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:51:26,441 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:51:26,441 — src.collectors.fcs_collector — INFO — [FCS] Currency Converter — USD to NGN: 0 records en 197ms
+2026-05-07 01:51:26,659 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/profile?symbol=NGN&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:51:26,661 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:51:26,661 — src.collectors.fcs_collector — INFO — [FCS] Currency Profile — NGN: 0 records en 219ms
+2026-05-07 01:51:26,861 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/list?country=nigeria&per_page=50&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:51:26,863 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 01:51:26,864 — src.collectors.fcs_collector — INFO — [FCS] Stock List — Nigeria: 0 records en 202ms
+2026-05-07 01:51:27,072 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/indices?country=nigeria&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 01:51:27,075 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 01:51:27,075 — src.collectors.fcs_collector — INFO — [FCS] Stock Indices — Nigeria: 0 records en 211ms
+2026-05-07 01:51:27,077 — africa_platform — INFO — FCS: 11 enregistrements collectés
+2026-05-07 01:51:27,077 — africa_platform — INFO — ═══ Collecte OpenBB ═══
+2026-05-07 01:51:41,421 — src.collectors.openbb_collector — INFO — OpenBB SDK initialisé avec succès
+2026-05-07 01:52:01,189 — africa_platform — INFO — OpenBB: collecte terminée
+2026-05-07 01:52:01,194 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 01:52:01,195 — src.cleaner — WARNING — Date invalide ignorée: 
+2026-05-07 01:52:01,198 — africa_platform — INFO — Inséré WB/Country — Nigeria: 0 lignes en BDD
+2026-05-07 01:52:01,539 — src.cleaner — INFO — Révision WB détectée: NGA/NY.GDP.MKTP.CD 2024-12-31: 33.242097 → 252261880141.151 (758862715874.72%)
+2026-05-07 02:00:24,554 — africa_platform — INFO — ═══ Collecte FCS API ═══
+2026-05-07 02:00:26,239 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/latest?symbol=USDNGN%2CUSDXOF%2CUSDZAR%2CUSDKES%2CUSDGHS%2CUSDMAD%2CUSDEGP&period=1d&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:00:26,241 — src.collectors.fcs_collector — INFO — [FCS] Forex Latest — African pairs: 11 records en 757ms
+2026-05-07 02:00:26,444 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 400 Bad Request"
+2026-05-07 02:00:26,447 — src.collectors.fcs_collector — ERROR — [FCS] Forex History — NGN/USD daily: ERREUR — Client error '400 Bad Request' for url 'https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 02:00:26,641 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/converter?pair1=USD&pair2=NGN&amount=1000&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:00:26,643 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 02:00:26,643 — src.collectors.fcs_collector — INFO — [FCS] Currency Converter — USD to NGN: 0 records en 195ms
+2026-05-07 02:00:26,844 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/profile?symbol=NGN&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:00:26,847 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 02:00:26,847 — src.collectors.fcs_collector — INFO — [FCS] Currency Profile — NGN: 0 records en 204ms
+2026-05-07 02:00:27,053 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/list?country=nigeria&per_page=50&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:00:27,055 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 02:00:27,055 — src.collectors.fcs_collector — INFO — [FCS] Stock List — Nigeria: 0 records en 207ms
+2026-05-07 02:00:27,264 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/indices?country=nigeria&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:00:27,266 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 02:00:27,266 — src.collectors.fcs_collector — INFO — [FCS] Stock Indices — Nigeria: 0 records en 210ms
+2026-05-07 02:00:27,267 — africa_platform — INFO — FCS: 11 enregistrements collectés
+2026-05-07 02:00:28,854 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 02:00:29,000 — africa_platform — INFO — Inséré FCS/Forex Latest — African pairs: 11 lignes en BDD
+2026-05-07 02:00:29,000 — africa_platform — INFO — Données collectées et insérées pour fcs
+2026-05-07 02:05:44,578 — africa_platform — INFO — ═══ Collecte FCS API ═══
+2026-05-07 02:05:46,256 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/latest?symbol=USDNGN%2CUSDXOF%2CUSDZAR%2CUSDKES%2CUSDGHS%2CUSDMAD%2CUSDEGP&period=1d&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:05:46,258 — src.collectors.fcs_collector — INFO — [FCS] Forex Latest — African pairs: 11 records en 767ms
+2026-05-07 02:05:46,480 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 400 Bad Request"
+2026-05-07 02:05:46,482 — src.collectors.fcs_collector — ERROR — [FCS] Forex History — NGN/USD daily: ERREUR — Client error '400 Bad Request' for url 'https://api-v4.fcsapi.com/forex/history?symbol=USDNGN&period=1d&from=2024-01-01&to=2025-01-01&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-05-07 02:05:46,687 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/converter?pair1=USD&pair2=NGN&amount=1000&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:05:46,689 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 02:05:46,690 — src.collectors.fcs_collector — INFO — [FCS] Currency Converter — USD to NGN: 0 records en 207ms
+2026-05-07 02:05:46,889 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/forex/profile?symbol=NGN&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:05:46,891 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 02:05:46,891 — src.collectors.fcs_collector — INFO — [FCS] Currency Profile — NGN: 0 records en 201ms
+2026-05-07 02:05:47,098 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/list?country=nigeria&per_page=50&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:05:47,101 — src.collectors.fcs_collector — WARNING — FCS API error: Rate limit exceeded. Your plan allows 3 requests per minute. Please wait and try again.
+2026-05-07 02:05:47,101 — src.collectors.fcs_collector — INFO — [FCS] Stock List — Nigeria: 0 records en 210ms
+2026-05-07 02:05:47,300 — httpx — INFO — HTTP Request: GET https://api-v4.fcsapi.com/stock/indices?country=nigeria&access_key=bseR8PbZinbcwfolECZFnbNvPi1l9 "HTTP/1.1 200 OK"
+2026-05-07 02:05:47,302 — src.collectors.fcs_collector — WARNING — FCS API error: Sorry, You are not allow to access this API endpoint. Please upgrade your plan
+2026-05-07 02:05:47,303 — src.collectors.fcs_collector — INFO — [FCS] Stock Indices — Nigeria: 0 records en 201ms
+2026-05-07 02:05:47,304 — africa_platform — INFO — FCS: 11 enregistrements collectés
+2026-05-07 02:05:48,575 — africa_platform — INFO — ═══ Nettoyage des données ═══
+2026-05-07 02:05:48,744 — africa_platform — INFO — Inséré FCS/Forex Latest — African pairs: 11 lignes en BDD
+2026-05-07 02:05:48,744 — africa_platform — INFO — Données collectées et insérées pour fcs

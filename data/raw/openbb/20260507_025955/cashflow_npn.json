@@ -1,0 +1,7 @@
+{
+  "data": "  period_ending  ...  amortization_cash_flow\n0    2025-03-31  ...                     NaN\n1    2024-03-31  ...                     NaN\n2    2023-03-31  ...                     NaN\n3    2022-03-31  ...             146000000.0\n\n[4 rows x 56 columns]",
+  "records_count": 4,
+  "status": "SUCCESS",
+  "duration_ms": 859,
+  "source": "openbb_yfinance"
+}

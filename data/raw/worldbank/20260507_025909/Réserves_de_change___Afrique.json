@@ -1,0 +1,1202 @@
+[
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2025",
+    "value": 4472457558.56406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2024",
+    "value": 4472457558.56406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2023",
+    "value": 3623904994.58702,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2022",
+    "value": 5205457212.278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2021",
+    "value": 9916916899.67781,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2020",
+    "value": 7884091538.70727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2019",
+    "value": 7563210340.92838,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2018",
+    "value": 6294851564.02725,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2017",
+    "value": 7015187159.64987,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2016",
+    "value": 5866729596.16504,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2015",
+    "value": 5742645886.29529,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2014",
+    "value": 5563709271.19552,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2013",
+    "value": 5587739126.3869,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2012",
+    "value": 5835098328.20187,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2011",
+    "value": 5913600037.24248,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2025",
+    "value": 10066607177.351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2024",
+    "value": 10066607177.351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2023",
+    "value": 7341776189.84466,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2022",
+    "value": 7969488013.00049,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2021",
+    "value": 9490896580.9297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2020",
+    "value": 8297263558.90541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2019",
+    "value": 9115806005.21186,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2018",
+    "value": 8164380806.22987,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2017",
+    "value": 7325420063.33911,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2016",
+    "value": 7553884912.6237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2015",
+    "value": 7514864907.05536,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2014",
+    "value": 7874414432.36248,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2013",
+    "value": 6598881868.91412,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2012",
+    "value": 5711831324.95431,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2011",
+    "value": 4265145709.81446,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2025",
+    "value": 40405994024.7986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2024",
+    "value": 40405994024.7986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2023",
+    "value": 33452495121.7329,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2022",
+    "value": 36809762970.197,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2021",
+    "value": 41727503547.2316,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2020",
+    "value": 38028751517.615,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2019",
+    "value": 39382191478.7729,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2018",
+    "value": 42838869124.791,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2017",
+    "value": 40499220796.3652,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2016",
+    "value": 28020197619.3379,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2015",
+    "value": 29011450144.31,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2014",
+    "value": 35070259874.4871,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2013",
+    "value": 43675023637.5804,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2012",
+    "value": 44973806131.6587,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2011",
+    "value": 33691784435.7376,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2015",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2025",
+    "value": 65434957159.2265,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2024",
+    "value": 65434957159.2265,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2023",
+    "value": 62491675820.3129,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2022",
+    "value": 60553113006.2544,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2021",
+    "value": 57597149617.2517,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2020",
+    "value": 55008491995.5568,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2019",
+    "value": 55055893656.867,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2018",
+    "value": 51642041966.6735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2017",
+    "value": 50722891363.2361,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2016",
+    "value": 47180127300.8565,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2015",
+    "value": 45887065756.7249,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2014",
+    "value": 49121568380.4854,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2013",
+    "value": 49708174893.5691,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2012",
+    "value": 50688078405.0297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "FI.RES.TOTL.CD",
+      "value": "Total reserves (includes gold, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2011",
+    "value": 48748260246.0381,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

@@ -1,0 +1,3 @@
+# Ce fichier permet à Git de tracker le dossier vide data/raw/
+# Les données brutes JSON collectées seront créées ici automatiquement par archive_raw_data()
+# Structure : data/raw/{source}/{YYYYMMDD_HHMMSS}/{nom_requete}.json

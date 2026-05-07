@@ -1,0 +1,2 @@
+[console_scripts]
+africa-platform = src.main_analysis:main

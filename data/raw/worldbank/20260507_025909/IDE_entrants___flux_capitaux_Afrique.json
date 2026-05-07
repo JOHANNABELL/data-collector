@@ -1,0 +1,1922 @@
+[
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2025",
+    "value": 3121671772.60831,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2024",
+    "value": 3121671772.60831,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2023",
+    "value": 2485137116.69214,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2022",
+    "value": 1599115748.83326,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2021",
+    "value": 1392435143.38301,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2020",
+    "value": 712915894.481616,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2019",
+    "value": 848881139.442876,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2018",
+    "value": 620330654.359791,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2017",
+    "value": 975014998.795492,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2016",
+    "value": 577871524.156215,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2015",
+    "value": 494408755.77634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2014",
+    "value": 439356961.1509,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2013",
+    "value": 407592122.101427,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2012",
+    "value": 330255520.65457,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2011",
+    "value": 301972462.51786,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2010",
+    "value": 358468317.342001,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2009",
+    "value": 397624744.268005,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2008",
+    "value": 468377743.888901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2007",
+    "value": 443801751.423173,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "CI",
+      "value": "Cote d'Ivoire"
+    },
+    "countryiso3code": "CIV",
+    "date": "2006",
+    "value": 350964618.559396,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2025",
+    "value": 1765552579.5641,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2024",
+    "value": 1765552579.5641,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2023",
+    "value": 1319315614.67989,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2022",
+    "value": 1428411737.133,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2021",
+    "value": 2533586462.03873,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2020",
+    "value": 1875782953.46905,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2019",
+    "value": 3879831469.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2018",
+    "value": 2989035000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2017",
+    "value": 3254990000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2016",
+    "value": 3485333369.27963,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2015",
+    "value": 3192320530.7897,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2014",
+    "value": 3363389444.44444,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2013",
+    "value": 3227000000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2012",
+    "value": 3294520000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2011",
+    "value": 3247588000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2010",
+    "value": 2527350000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2009",
+    "value": 2372540000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2008",
+    "value": 2714916343.69978,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2007",
+    "value": 1383177929.85458,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "GH",
+      "value": "Ghana"
+    },
+    "countryiso3code": "GHA",
+    "date": "2006",
+    "value": 636010000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2025",
+    "value": 463439704.196417,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2024",
+    "value": 463439704.196417,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2023",
+    "value": 507964511.417799,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2022",
+    "value": 791581760.055161,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2021",
+    "value": 419719612.932137,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2020",
+    "value": -5403752.28986896,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2019",
+    "value": 469940266.776669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2018",
+    "value": 767761506.730644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2017",
+    "value": 1346085345.21691,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2016",
+    "value": 469533310.683932,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2015",
+    "value": 619724465.016411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2014",
+    "value": 820937598.360539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2013",
+    "value": 1118825000.1933,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2012",
+    "value": 1380173661.94265,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2011",
+    "value": 1450474757.0818,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2010",
+    "value": 178064606.752108,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2009",
+    "value": 116257608.986359,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2008",
+    "value": 95585680.2334439,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2007",
+    "value": 729044146.043719,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "KE",
+      "value": "Kenya"
+    },
+    "countryiso3code": "KEN",
+    "date": "2006",
+    "value": 50674725.1830694,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2025",
+    "value": 1080310701.18297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2024",
+    "value": 1080310701.18297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2023",
+    "value": 1872520530.04694,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2022",
+    "value": -186792428.930928,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2021",
+    "value": 3313210000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2020",
+    "value": 2385277665.91607,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2019",
+    "value": 2305099811.70357,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2018",
+    "value": 775247400.003029,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2017",
+    "value": 2412974916.23263,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2016",
+    "value": 3453258407.9848,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2015",
+    "value": 3064168904.45333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2014",
+    "value": 4693828631.89583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2013",
+    "value": 5562857987.46966,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2012",
+    "value": 7069908427.9365,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2011",
+    "value": 8841062050.7726,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2010",
+    "value": 6026253091.34715,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2009",
+    "value": 8555990006.71681,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2008",
+    "value": 8194071895.46246,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2007",
+    "value": 6036021404.82068,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "NG",
+      "value": "Nigeria"
+    },
+    "countryiso3code": "NGA",
+    "date": "2006",
+    "value": 4854353979.09082,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2025",
+    "value": 2016428880,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2024",
+    "value": 2016428880,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2023",
+    "value": 4789996739.26742,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2022",
+    "value": 2928675555.20778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2021",
+    "value": 2588127208.45378,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2020",
+    "value": 1845665272.73822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2019",
+    "value": 1065461344.07465,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2018",
+    "value": 847841574.790215,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2017",
+    "value": 588292997.958708,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2016",
+    "value": 472409799.846776,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2015",
+    "value": 409166125.814909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2014",
+    "value": 403098056.387862,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2013",
+    "value": 311366768.819424,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2012",
+    "value": 276159533.004473,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2011",
+    "value": 338661995.579347,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2010",
+    "value": 272092888.456612,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2009",
+    "value": 331473910.250357,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2008",
+    "value": 455739867.976293,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2007",
+    "value": 351458732.442619,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "SN",
+      "value": "Senegal"
+    },
+    "countryiso3code": "SEN",
+    "date": "2006",
+    "value": 289840300.29228,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2025",
+    "value": 2330218039.32031,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2024",
+    "value": 2330218039.32031,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2023",
+    "value": 3862994369.64947,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2022",
+    "value": 9238990828.45042,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2021",
+    "value": 40658789144.9382,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2020",
+    "value": 3153552569.39324,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2019",
+    "value": 5116098443.48715,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2018",
+    "value": 5569462350.15206,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2017",
+    "value": 2058579911.05235,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2016",
+    "value": 2215307020.39541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2015",
+    "value": 1521139945.30531,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2014",
+    "value": 5791659020.09996,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2013",
+    "value": 8232518815.62083,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2012",
+    "value": 4626029122.40006,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2011",
+    "value": 4139289122.68736,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2010",
+    "value": 3693271715.48139,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2009",
+    "value": 7624489973.88189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2008",
+    "value": 9885001293.44358,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2007",
+    "value": 6586792253.1097,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "BX.KLT.DINV.CD.WD",
+      "value": "Foreign direct investment, net inflows (BoP, current US$)"
+    },
+    "country": {
+      "id": "ZA",
+      "value": "South Africa"
+    },
+    "countryiso3code": "ZAF",
+    "date": "2006",
+    "value": 623291744.343519,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

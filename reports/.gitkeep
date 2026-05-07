@@ -1,0 +1,2 @@
+# Ce fichier permet à Git de tracker le dossier reports/
+# Les rapports PDF d'audit y seront générés automatiquement.

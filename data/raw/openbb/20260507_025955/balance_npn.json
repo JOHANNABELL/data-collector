@@ -1,0 +1,7 @@
+{
+  "data": "  period_ending  cash_financial  ...  financial_assets  derivative_product_liabilities\n0    2025-03-31    1.263000e+09  ...               NaN                             NaN\n1    2024-03-31    1.186000e+09  ...               NaN                             NaN\n2    2023-03-31    8.880000e+08  ...               0.0                             0.0\n3    2022-03-31    9.390000e+08  ...        13000000.0                       2000000.0\n\n[4 rows x 83 columns]",
+  "records_count": 4,
+  "status": "SUCCESS",
+  "duration_ms": 916,
+  "source": "openbb_yfinance"
+}

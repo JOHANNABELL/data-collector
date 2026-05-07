@@ -1,0 +1,7 @@
+{
+  "data": "  period_ending  operating_revenue  ...  impairment_of_capital_assets  average_dilution_earnings\n0    2025-03-31       7.181000e+09  ...                           NaN                        NaN\n1    2024-03-31       6.431000e+09  ...                           NaN                        NaN\n2    2023-03-31       5.960000e+09  ...                           NaN                        NaN\n3    2022-03-31       6.294000e+09  ...                           0.0               -230000000.0\n\n[4 rows x 51 columns]",
+  "records_count": 4,
+  "status": "SUCCESS",
+  "duration_ms": 933,
+  "source": "openbb_yfinance"
+}
