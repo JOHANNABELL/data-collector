@@ -1,0 +1,2862 @@
+[
+  {
+    "ticker": "ABBEYBDS",
+    "name": "Abbey Mortgage Bank Plc",
+    "price": 5.95,
+    "change": -0.05,
+    "change_pct": -0.83,
+    "volume": 8059761.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ABCTRANS",
+    "name": "ABC Transport Plc",
+    "price": 5.7,
+    "change": 0.51,
+    "change_pct": 9.83,
+    "volume": 827085.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ACADEMY",
+    "name": "Academy Press Plc",
+    "price": 7.05,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 114191.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ACCESSCORP",
+    "name": "Access Holdings Plc",
+    "price": 24.1,
+    "change": 0.65,
+    "change_pct": 2.77,
+    "volume": 85407176.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AFRINSURE",
+    "name": "African Alliance Insurance Plc",
+    "price": 0.2,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AFRIPRUD",
+    "name": "Africa Prudential Plc",
+    "price": 13.45,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 707020.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AFROMEDIA",
+    "name": "Afromedia Plc",
+    "price": 0.24,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AIICO",
+    "name": "AIICO Insurance Plc",
+    "price": 4.59,
+    "change": 0.09,
+    "change_pct": 2.0,
+    "volume": 8859604.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AIRTELAFRI",
+    "name": "Airtel Africa Plc",
+    "price": 3323.4,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 1570.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ALEX",
+    "name": "Alex Picot (Nigeria) Plc",
+    "price": 9.5,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 165308.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ARADEL",
+    "name": "Aradel Holdings Plc",
+    "price": 1880.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 2005485.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AUSTINLAZ",
+    "name": "Austin Laz & Company Plc",
+    "price": 3.39,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 329464.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AVAIF",
+    "name": "Avon HMO Plc",
+    "price": 1000000.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "BAPLC",
+    "name": "Bon Appetit Plc",
+    "price": 6.25,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "BERGER",
+    "name": "Berger Paints Nigeria Plc",
+    "price": 108.6,
+    "change": 9.85,
+    "change_pct": 9.97,
+    "volume": 2065736.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "BETAGLAS",
+    "name": "Beta Glass Plc",
+    "price": 570.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 113401.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "BUACEMENT",
+    "name": "BUA Cement Plc",
+    "price": 427.9,
+    "change": 26.9,
+    "change_pct": 6.71,
+    "volume": 2985563.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "BUAFOODS",
+    "name": "BUA Foods Plc",
+    "price": 967.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 195263.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CADBURY",
+    "name": "Cadbury Nigeria Plc",
+    "price": 72.6,
+    "change": 6.6,
+    "change_pct": 10.0,
+    "volume": 1692057.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CAP",
+    "name": "CAP Plc",
+    "price": 233.7,
+    "change": 21.2,
+    "change_pct": 9.98,
+    "volume": 2165311.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CAVERTON",
+    "name": "Caverton Offshore Support Group Plc",
+    "price": 6.0,
+    "change": 0.0,
+    "change_pct": 7.5,
+    "volume": 3499002.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CHAMPION",
+    "name": "Champion Breweries Plc",
+    "price": 13.8,
+    "change": -0.8,
+    "change_pct": -5.48,
+    "volume": 962778.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CHAMS",
+    "name": "Chams Holding Company Plc",
+    "price": 3.19,
+    "change": 0.09,
+    "change_pct": 2.9,
+    "volume": 25328433.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CHELLARAM",
+    "name": "Chellaram Plc",
+    "price": 13.2,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 97895.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CILEASING",
+    "name": "C&I Leasing Plc",
+    "price": 7.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 549976.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CNIF",
+    "name": "CNI Finance Plc",
+    "price": 110.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 1071.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CONHALLPLC",
+    "name": "Consolidated Hallmark Holdings Plc",
+    "price": 5.71,
+    "change": -0.3,
+    "change_pct": -4.99,
+    "volume": 3543481.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CONOIL",
+    "name": "Conoil Plc",
+    "price": 194.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 328392.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CORNERST",
+    "name": "Cornerstone Insurance Plc",
+    "price": 6.0,
+    "change": -0.3,
+    "change_pct": -4.76,
+    "volume": 994702.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CUSTODIAN",
+    "name": "Custodian Investment Plc",
+    "price": 89.8,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 434095.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CUTIX",
+    "name": "Cutix Plc",
+    "price": 3.21,
+    "change": 0.0,
+    "change_pct": -0.31,
+    "volume": 4133649.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "CWG",
+    "name": "CWG Plc",
+    "price": 20.9,
+    "change": -0.4,
+    "change_pct": -1.88,
+    "volume": 1431390.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "DAARCOMM",
+    "name": "DAAR Communications Plc",
+    "price": 1.58,
+    "change": 0.09,
+    "change_pct": 6.04,
+    "volume": 2924772.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "DANGCEM",
+    "name": "Dangote Cement Plc",
+    "price": 1088.0,
+    "change": 98.9,
+    "change_pct": 10.0,
+    "volume": 5459450.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "DANGSUGAR",
+    "name": "Dangote Sugar Refinery Plc",
+    "price": 93.0,
+    "change": -2.3,
+    "change_pct": -2.41,
+    "volume": 5819324.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "DEAPCAP",
+    "name": "Deap Capital Management & Trust Plc",
+    "price": 5.5,
+    "change": -0.59,
+    "change_pct": -9.69,
+    "volume": 8360831.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "EKOCORP",
+    "name": "Eko Corporation Plc",
+    "price": 5.8,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ELLAHLAKES",
+    "name": "Ellah Lakes Plc",
+    "price": 10.0,
+    "change": -1.0,
+    "change_pct": -9.09,
+    "volume": 17305903.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ENAMELWA",
+    "name": "Enamelware Nigeria Plc",
+    "price": 37.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 1000.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ETERNA",
+    "name": "Eterna Plc",
+    "price": 33.55,
+    "change": -3.7,
+    "change_pct": -9.93,
+    "volume": 1023815.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ETI",
+    "name": "Ecobank Transnational Incorporated",
+    "price": 88.0,
+    "change": 7.35,
+    "change_pct": 9.11,
+    "volume": 5712721.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "ETRANZACT",
+    "name": "eTranzact International Plc",
+    "price": 18.5,
+    "change": 1.5,
+    "change_pct": 8.82,
+    "volume": 600910.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "EUNISELL",
+    "name": "Eunisell Interlinked Plc",
+    "price": 169.95,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 10416.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FCMB",
+    "name": "FCMB Group Plc",
+    "price": 11.0,
+    "change": 0.0,
+    "change_pct": 2.27,
+    "volume": 99420779.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FIDELITYBK",
+    "name": "Fidelity Bank Plc",
+    "price": 21.55,
+    "change": 1.0,
+    "change_pct": 4.87,
+    "volume": 19615227.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FIDSON",
+    "name": "Fidson Healthcare Plc",
+    "price": 103.0,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 934218.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FIRSTHOLDCO",
+    "name": "First HoldCo Plc",
+    "price": 67.8,
+    "change": 6.15,
+    "change_pct": 9.98,
+    "volume": 12107883.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FTGINSURE",
+    "name": "Fortis Insurance Plc",
+    "price": 1.06,
+    "change": -0.01,
+    "change_pct": -0.93,
+    "volume": 41544256.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "FTNCOCOA",
+    "name": "FTN Cocoa Processors Plc",
+    "price": 8.25,
+    "change": 0.21,
+    "change_pct": 2.61,
+    "volume": 29501587.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "GEREGU",
+    "name": "Geregu Power Plc",
+    "price": 1132.5,
+    "change": 0.0,
+    "change_pct": NaN,
+    "volume": 2036.0,
+    "scraped_at": "2026-05-08T15:00:01.29+00:00",
+    "exchange_code": "NGX"
+  },
+  {
+    "ticker": "AADS",
+    "name": "AngloGold Ashanti Depositary Shares",
+    "price": 0.42,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 108.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ACCESS",
+    "name": "Access Bank Ghana",
+    "price": 30.6,
+    "change": -3.38,
+    "change_pct": NaN,
+    "volume": 79.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ADB",
+    "name": "Agricultural Development Bank",
+    "price": 5.3,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 1.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "AGA",
+    "name": "AngloGold Ashanti Limited",
+    "price": 37.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ALLGH",
+    "name": "Atlantic Lithium Ltd",
+    "price": 7.8,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 309.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ASG",
+    "name": "Asante Gold Corp",
+    "price": 8.89,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 1.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "BOPP",
+    "name": "Benso Oil Palm Plantation Limited",
+    "price": 85.5,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 586.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "CAL",
+    "name": "CalBank Plc",
+    "price": 0.8,
+    "change": -0.07,
+    "change_pct": NaN,
+    "volume": 364433.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "CALPREF",
+    "name": "CalBank Preference Shares",
+    "price": NaN,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "CLYD",
+    "name": "Clydestone Ghana Limited",
+    "price": 1.64,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "CMLT",
+    "name": "Camelot Ghana Limited",
+    "price": 0.14,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "CPC",
+    "name": "Cocoa Processing Company Limited",
+    "price": 0.12,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "DASPHARMA",
+    "name": "Dannex Ayrton Starwin Plc",
+    "price": 0.41,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 224.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "DIGICUT",
+    "name": "Digicut Production & Advertising",
+    "price": 0.09,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "EGH",
+    "name": "Ecobank Ghana Limited",
+    "price": 48.85,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 99.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "EGL",
+    "name": "Enterprise Group Limited",
+    "price": 10.64,
+    "change": -0.01,
+    "change_pct": NaN,
+    "volume": 4366.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ETI",
+    "name": "Ecobank Transnational Incorporated",
+    "price": 1.6,
+    "change": -0.17,
+    "change_pct": NaN,
+    "volume": 765930.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "FAB",
+    "name": "First Atlantic Bank",
+    "price": 7.97,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "FML",
+    "name": "Fan Milk Plc",
+    "price": 13.93,
+    "change": 1.26,
+    "change_pct": NaN,
+    "volume": 5610.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "GCB",
+    "name": "GCB Bank Limited",
+    "price": 40.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 3651.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "GGBL",
+    "name": "Guinness Ghana Breweries Limited",
+    "price": 14.96,
+    "change": -0.01,
+    "change_pct": NaN,
+    "volume": 1451.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "GLD",
+    "name": "NewGold ETF",
+    "price": 497.01,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 2.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "GOIL",
+    "name": "Ghana Oil Company Limited",
+    "price": 7.96,
+    "change": -0.02,
+    "change_pct": NaN,
+    "volume": 10623.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "HORDS",
+    "name": "Hords Limited",
+    "price": 0.1,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 398641.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "IIL",
+    "name": "Intravenous Infusions Limited",
+    "price": 0.05,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "MAC",
+    "name": "Mega African Capital Limited",
+    "price": 5.2,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "MMH",
+    "name": "Meridian-Marshall Holdings",
+    "price": 0.1,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "MTNGH",
+    "name": "MTN Ghana",
+    "price": 6.6,
+    "change": -0.24,
+    "change_pct": NaN,
+    "volume": 2478506.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "RBGH",
+    "name": "Republic Bank Ghana Limited",
+    "price": 5.53,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 746.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "SAMBA",
+    "name": "Samba Foods Limited",
+    "price": 0.55,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "SCB",
+    "name": "Standard Chartered Bank Limited",
+    "price": 71.38,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 52.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "SCBPREF",
+    "name": "Stanchart Preferential Shares",
+    "price": 0.9,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "SIC",
+    "name": "SIC Insurance Company Limited",
+    "price": 6.0,
+    "change": -0.02,
+    "change_pct": NaN,
+    "volume": 16921.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "SOGEGH",
+    "name": "Societe Generale Ghana Limited",
+    "price": 6.39,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 1582.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "TBL",
+    "name": "Trust Bank Gambia Limited",
+    "price": 1.2,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "TLW",
+    "name": "Tullow Oil Plc",
+    "price": 11.92,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 150.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "TOTAL",
+    "name": "TotalEnergies Marketing Ghana",
+    "price": 36.49,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 65.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "UNIL",
+    "name": "Unilever Ghana Limited",
+    "price": 30.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 571.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ZEN",
+    "name": "ZEN",
+    "price": 7.36,
+    "change": 0.66,
+    "change_pct": NaN,
+    "volume": 4000.0,
+    "scraped_at": "2026-05-09T12:44:25.251+00:00",
+    "exchange_code": "GSE"
+  },
+  {
+    "ticker": "ABSA",
+    "name": "ABSA Bank Kenya",
+    "price": 28.1,
+    "change": -0.5,
+    "change_pct": -1.75,
+    "volume": 213740.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "AMAC",
+    "name": "Africa Mega Agricorp",
+    "price": 109.25,
+    "change": -0.25,
+    "change_pct": -0.23,
+    "volume": 581.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "BAT",
+    "name": "British American Tobacco Kenya",
+    "price": 569.0,
+    "change": -1.0,
+    "change_pct": -0.18,
+    "volume": 139160.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "BKG",
+    "name": "BK Group",
+    "price": 53.5,
+    "change": -1.0,
+    "change_pct": -1.83,
+    "volume": 42830.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "BOC",
+    "name": "B.O.C Kenya",
+    "price": 151.0,
+    "change": 0.75,
+    "change_pct": 0.5,
+    "volume": 1370.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "BRIT",
+    "name": "Britam Holdings",
+    "price": 12.25,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 37260.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "CARB",
+    "name": "Carbacid Investments",
+    "price": 28.9,
+    "change": -0.3,
+    "change_pct": -1.03,
+    "volume": 6020.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "CGEN",
+    "name": "Car & General (K) Ltd",
+    "price": 80.25,
+    "change": -2.0,
+    "change_pct": -2.43,
+    "volume": 5750.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "CIC",
+    "name": "CIC Insurance Group Ltd",
+    "price": 4.33,
+    "change": -0.09,
+    "change_pct": -2.04,
+    "volume": 67360.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "COOP",
+    "name": "The Co-operative Bank of Kenya Ltd",
+    "price": 29.4,
+    "change": 0.1,
+    "change_pct": 0.34,
+    "volume": 116400.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "CRWN",
+    "name": "Crown Paints Kenya",
+    "price": 63.25,
+    "change": 1.0,
+    "change_pct": 1.61,
+    "volume": 1760.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "CTUM",
+    "name": "Centum Investment Co",
+    "price": 13.75,
+    "change": 0.15,
+    "change_pct": 1.1,
+    "volume": 4340.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "DTK",
+    "name": "Diamond Trust Bank Kenya",
+    "price": 149.0,
+    "change": 2.0,
+    "change_pct": 1.36,
+    "volume": 11840.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "EABL",
+    "name": "East African Breweries",
+    "price": 245.25,
+    "change": 6.0,
+    "change_pct": 2.51,
+    "volume": 6420.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "EGAD",
+    "name": "Eaagads Ltd",
+    "price": 33.55,
+    "change": 0.2,
+    "change_pct": 0.6,
+    "volume": 145.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "EQTY",
+    "name": "Equity Group Holdings",
+    "price": 74.75,
+    "change": 0.25,
+    "change_pct": 0.34,
+    "volume": 1380000.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "EVRD",
+    "name": "Eveready East Africa Ltd",
+    "price": 1.13,
+    "change": 0.02,
+    "change_pct": 1.8,
+    "volume": 236620.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "FTGH",
+    "name": "Flame Tree Group Holdings Ltd",
+    "price": 1.88,
+    "change": 0.13,
+    "change_pct": 7.43,
+    "volume": 57940.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "GLD",
+    "name": "ABSA NewGold ETF",
+    "price": 5.58,
+    "change": -5574.42,
+    "change_pct": 0.0,
+    "volume": 35.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "HAFR",
+    "name": "Home Afrika Ltd",
+    "price": 1.34,
+    "change": -0.01,
+    "change_pct": -0.74,
+    "volume": 248450.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "HFCK",
+    "name": "HF Group",
+    "price": 9.08,
+    "change": 0.06,
+    "change_pct": 0.67,
+    "volume": 169010.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "IMH",
+    "name": "I & M Holdings",
+    "price": 49.95,
+    "change": 0.25,
+    "change_pct": 0.5,
+    "volume": 39160.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "JUB",
+    "name": "Jubilee Holdings",
+    "price": 385.75,
+    "change": 2.5,
+    "change_pct": 0.65,
+    "volume": 120.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KAPC",
+    "name": "Kapchorua Tea Kenya",
+    "price": 252.0,
+    "change": 2.0,
+    "change_pct": 0.8,
+    "volume": 7080.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KCB",
+    "name": "Kenya Commercial Bank",
+    "price": 66.75,
+    "change": -0.25,
+    "change_pct": -0.37,
+    "volume": 3330000.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KEGN",
+    "name": "KenGen Co.",
+    "price": 9.24,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 2650000.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KNRE",
+    "name": "Kenya Re Insurance Corporation",
+    "price": 3.32,
+    "change": 0.12,
+    "change_pct": 3.75,
+    "volume": 783240.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KPLC",
+    "name": "Kenya Power & Lighting  Co",
+    "price": 16.15,
+    "change": -0.05,
+    "change_pct": -0.31,
+    "volume": 799160.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KQ",
+    "name": "Kenya Airways Ltd",
+    "price": 6.1,
+    "change": -0.06,
+    "change_pct": -0.97,
+    "volume": 318420.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "KUKZ",
+    "name": "Kakuzi",
+    "price": 409.25,
+    "change": 8.75,
+    "change_pct": 2.18,
+    "volume": 217.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "LBTY",
+    "name": "Liberty Kenya Holdings",
+    "price": 9.78,
+    "change": -0.04,
+    "change_pct": -0.41,
+    "volume": 11550.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "LIMT",
+    "name": "The Limuru Tea Co.",
+    "price": 507.0,
+    "change": -3.0,
+    "change_pct": -0.59,
+    "volume": 105.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "LKL",
+    "name": "Longhorn Publishers",
+    "price": 2.87,
+    "change": -0.03,
+    "change_pct": -1.03,
+    "volume": 10160.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "NBV",
+    "name": "Nairobi Business Ventures",
+    "price": 1.38,
+    "change": -0.01,
+    "change_pct": -0.72,
+    "volume": 95980.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "NCBA",
+    "name": "NCBA Group",
+    "price": 88.25,
+    "change": -0.25,
+    "change_pct": -0.28,
+    "volume": 149680.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "NMG",
+    "name": "Nation Media Group Plc",
+    "price": 13.15,
+    "change": 0.05,
+    "change_pct": 0.38,
+    "volume": 28760.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "NSE",
+    "name": "Nairobi Securities Exchange",
+    "price": 20.1,
+    "change": -0.15,
+    "change_pct": -0.74,
+    "volume": 76290.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "OCH",
+    "name": "Olympia Capital Holdings Ltd",
+    "price": 6.98,
+    "change": 0.28,
+    "change_pct": 4.18,
+    "volume": 599.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "PORT",
+    "name": "E.A.Portland Cement Co. Ltd",
+    "price": 78.25,
+    "change": 0.75,
+    "change_pct": 0.97,
+    "volume": 174.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SASN",
+    "name": "Sasini Plc.",
+    "price": 28.5,
+    "change": 0.25,
+    "change_pct": 0.88,
+    "volume": 9590.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SBIC",
+    "name": "Stanbic Holdings Plc",
+    "price": 290.0,
+    "change": 2.0,
+    "change_pct": 0.69,
+    "volume": 695600.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SCAN",
+    "name": "WPP Scangroup",
+    "price": 2.12,
+    "change": 0.02,
+    "change_pct": 0.95,
+    "volume": 250360.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SCBK",
+    "name": "Standard Chartered Bank Kenya Ltd",
+    "price": 334.75,
+    "change": -2.0,
+    "change_pct": -0.59,
+    "volume": 44890.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SCOM",
+    "name": "Safaricom",
+    "price": 32.2,
+    "change": 0.1,
+    "change_pct": 0.31,
+    "volume": 652260.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SGL",
+    "name": "Standard Group",
+    "price": 5.9,
+    "change": -0.14,
+    "change_pct": -2.32,
+    "volume": 4710.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SKL",
+    "name": "Shri Krishana Overseas",
+    "price": 10.2,
+    "change": 0.34,
+    "change_pct": 3.45,
+    "volume": 13630.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SLAM",
+    "name": "Sanlam Kenya",
+    "price": 8.92,
+    "change": 0.6,
+    "change_pct": 7.21,
+    "volume": 2170.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SMER",
+    "name": "Sameer Africa",
+    "price": 16.3,
+    "change": -0.4,
+    "change_pct": -2.4,
+    "volume": 4870.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "SMWF",
+    "name": "SMWF Satrix MSCI World Feeder ETF",
+    "price": 910.0,
+    "change": 10.0,
+    "change_pct": 1.11,
+    "volume": 36.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "TOTL",
+    "name": "TotalEnergies Marketing Kenya",
+    "price": 44.95,
+    "change": -0.95,
+    "change_pct": -2.07,
+    "volume": 18050.0,
+    "scraped_at": "2026-05-09T12:44:36.343+00:00",
+    "exchange_code": "NSE"
+  },
+  {
+    "ticker": "27FGMF",
+    "name": "27four Global Multi-Factor AMETF",
+    "price": 13.82,
+    "change": 0.23,
+    "change_pct": 1.6924,
+    "volume": 145350.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "27FGSE",
+    "name": "27four Global Shariah Equity AMETF",
+    "price": 11.2,
+    "change": 0.17,
+    "change_pct": 1.5413,
+    "volume": 22299.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "27FLCE",
+    "name": "27four Large Cap Equity AMETF",
+    "price": 15.4,
+    "change": 0.09,
+    "change_pct": 0.5879,
+    "volume": 64870.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "27FSMF",
+    "name": "27four SA Multi-Factor Equity AMETF",
+    "price": 14.21,
+    "change": -0.03,
+    "change_pct": -0.2268,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "4SI",
+    "name": "4Sight Holdings Limited",
+    "price": 0.69,
+    "change": -0.03,
+    "change_pct": -4.1667,
+    "volume": 10000.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "91DINC",
+    "name": "Ninety One Diversified Income AMETF",
+    "price": 10.3,
+    "change": 0.06,
+    "change_pct": 0.5859,
+    "volume": 263051.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "91GINC",
+    "name": "Ninety One Global Income AMETF",
+    "price": 9.76,
+    "change": -0.01,
+    "change_pct": -0.1024,
+    "volume": 45535.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ABG",
+    "name": "Absa Group Limited",
+    "price": 230.62,
+    "change": -0.74,
+    "change_pct": -0.3198,
+    "volume": 1009370.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ACL",
+    "name": "ArcelorMittal SA Limited",
+    "price": 1.27,
+    "change": -0.01,
+    "change_pct": -0.7813,
+    "volume": 19729.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ACS",
+    "name": "Acsion Limited",
+    "price": 10.88,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ACT",
+    "name": "AfroCentric Inv Corp Ltd",
+    "price": 1.25,
+    "change": 0.05,
+    "change_pct": 4.1667,
+    "volume": 56400.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ADH",
+    "name": "ADvTECH Ltd",
+    "price": 44.66,
+    "change": 0.23,
+    "change_pct": 0.5177,
+    "volume": 165071.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ADR",
+    "name": "Adcorp Holdings Limited",
+    "price": 5.95,
+    "change": -0.21,
+    "change_pct": -3.4091,
+    "volume": 42929.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ADW",
+    "name": "African Dawn Capital Ltd",
+    "price": 0.13,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 1740.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ADXWWE",
+    "name": "Adviceworx Worldwide Equity AMETF",
+    "price": 10.03,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 45000.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AEG",
+    "name": "Aveng Group Limited",
+    "price": 4.54,
+    "change": -0.15,
+    "change_pct": -3.1983,
+    "volume": 1232.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AEL",
+    "name": "Altron: Allied Electronics Corporation",
+    "price": 22.43,
+    "change": 0.09,
+    "change_pct": 0.4029,
+    "volume": 27211.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AFE",
+    "name": "AECI Limited",
+    "price": 114.5,
+    "change": -0.45,
+    "change_pct": -0.3915,
+    "volume": 210824.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AFEP",
+    "name": "AECI 5.5% Preference Shares",
+    "price": 14.45,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AFH",
+    "name": "Alexander Forbes Grp Hldgs",
+    "price": 7.52,
+    "change": -0.09,
+    "change_pct": -1.1827,
+    "volume": 15790.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AFT",
+    "name": "Afrimat Limited",
+    "price": 33.64,
+    "change": -0.03,
+    "change_pct": -0.0891,
+    "volume": 93487.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AGL",
+    "name": "Anglo American plc",
+    "price": 865.71,
+    "change": 7.35,
+    "change_pct": 0.8563,
+    "volume": 799142.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AGOGB",
+    "name": "Allan Gray - Orbis Global Balanced AMETF",
+    "price": 11.26,
+    "change": -0.1,
+    "change_pct": -0.9174,
+    "volume": 4815.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AGOGE",
+    "name": "Allan Gray - Orbis Global Equity AMETF",
+    "price": 11.31,
+    "change": 0.05,
+    "change_pct": 0.444,
+    "volume": 7377.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AME",
+    "name": "African Media Ent Ltd",
+    "price": 40.11,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AMIB50",
+    "name": "EasyETFs AMI Big50 ETF",
+    "price": 6.79,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 66.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AMPSTI",
+    "name": "Amplify Strategic Income AMETF",
+    "price": 50.85,
+    "change": -0.23,
+    "change_pct": -0.4647,
+    "volume": 40.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ANG",
+    "name": "Anglogold Ashanti Ltd",
+    "price": 1724.79,
+    "change": 53.86,
+    "change_pct": 3.2234,
+    "volume": 836171.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ANH",
+    "name": "Anheuser-Busch InBev SA/NV",
+    "price": 1307.06,
+    "change": 1.86,
+    "change_pct": 0.1425,
+    "volume": 86096.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ANI",
+    "name": "Afine Investments Ltd",
+    "price": 5.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AON",
+    "name": "African & Overseas Enterprises N-Shares",
+    "price": 13.38,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AOO",
+    "name": "African & Overseas Enterprises Ltd",
+    "price": 20.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AOVP",
+    "name": "African & Overseas Ent Preference",
+    "price": 10.5,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "APACXJ",
+    "name": "CoreShares All Asia AMETF",
+    "price": 15.41,
+    "change": 0.12,
+    "change_pct": 0.7848,
+    "volume": 27562.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "APF",
+    "name": "Accelerate Property Fund Limited",
+    "price": 0.59,
+    "change": -0.01,
+    "change_pct": -1.6667,
+    "volume": 837389.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "APH",
+    "name": "Alphamin Resources Corp",
+    "price": 18.19,
+    "change": 0.26,
+    "change_pct": 1.4501,
+    "volume": 2340.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "APN",
+    "name": "Aspen Pharmacare Holdings",
+    "price": 146.92,
+    "change": -0.91,
+    "change_pct": -0.6156,
+    "volume": 1119718.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "APO",
+    "name": "aReit Prop Ltd",
+    "price": 2.99,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AQUA",
+    "name": "AQU Actively Managed ETF",
+    "price": 11.7,
+    "change": -0.07,
+    "change_pct": -0.5947,
+    "volume": 80.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ARI",
+    "name": "African Rainbow Min Ltd",
+    "price": 229.66,
+    "change": -5.38,
+    "change_pct": -2.289,
+    "volume": 417950.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ARL",
+    "name": "Astral Foods Ltd",
+    "price": 243.01,
+    "change": -0.72,
+    "change_pct": -0.2954,
+    "volume": 9972.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ART",
+    "name": "Argent Industrial Ltd",
+    "price": 38.01,
+    "change": 1.01,
+    "change_pct": 2.7297,
+    "volume": 45144.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ASBI",
+    "name": "EasyETFs Africa Bond ETF",
+    "price": 70.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": 0.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ASIETF",
+    "name": "Arysteq Short-Term Income AMETF",
+    "price": 10.05,
+    "change": 0.06,
+    "change_pct": 0.6006,
+    "volume": 4000.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ATT",
+    "name": "Attacq Limited",
+    "price": 16.54,
+    "change": 0.01,
+    "change_pct": 0.0605,
+    "volume": 105900.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AVI",
+    "name": "AVI Ltd",
+    "price": 98.43,
+    "change": -1.04,
+    "change_pct": -1.0455,
+    "volume": 285162.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "AXX",
+    "name": "Araxi Ltd",
+    "price": 2.1,
+    "change": -0.01,
+    "change_pct": -0.4739,
+    "volume": 5104174.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "BAC",
+    "name": "Africa Bitcoin Corporation Ltd",
+    "price": 9.75,
+    "change": 0.05,
+    "change_pct": 0.6452,
+    "volume": 1000.0,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "BACA",
+    "name": "Africa Bitcoin Corp Preferred A",
+    "price": 1.4,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "BACB",
+    "name": "Africa Bitcoin Corp Preferred B",
+    "price": 10.89,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T14:58:26.492+00:00",
+    "exchange_code": "JSE"
+  },
+  {
+    "ticker": "ABJC",
+    "name": "Servair Abidjan C\u00f4te d\u2019Ivoire",
+    "price": 3020.0,
+    "change": 5.0,
+    "change_pct": 0.1658,
+    "volume": 1121.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BICB",
+    "name": "BIIC B\u00e9nin",
+    "price": 5120.0,
+    "change": -80.0,
+    "change_pct": -1.5385,
+    "volume": 2755.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BICC",
+    "name": "BICI C\u00f4te d\u2019Ivoire",
+    "price": 25200.0,
+    "change": 205.0,
+    "change_pct": 0.8202,
+    "volume": 383.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BNBC",
+    "name": "Bernabe C\u00f4te d\u2019Ivoire",
+    "price": 1335.0,
+    "change": -15.0,
+    "change_pct": -1.1111,
+    "volume": 1454.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOAB",
+    "name": "Bank of Africa - Benin",
+    "price": 9300.0,
+    "change": -40.0,
+    "change_pct": -0.4283,
+    "volume": 12617.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOABF",
+    "name": "Bank of Africa - Burkina Faso",
+    "price": 5400.0,
+    "change": -5.0,
+    "change_pct": -0.0925,
+    "volume": 4613.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOAC",
+    "name": "Bank of Africa - C\u00f4te d\u2019Ivoire",
+    "price": 8650.0,
+    "change": -135.0,
+    "change_pct": -1.5367,
+    "volume": 7105.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOAM",
+    "name": "Bank of Africa - Mali",
+    "price": 4690.0,
+    "change": 10.0,
+    "change_pct": 0.2137,
+    "volume": 1139.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOAN",
+    "name": "Bank of Africa - Niger",
+    "price": 3500.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 9120.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "BOAS",
+    "name": "Bank of Africa - Senegal",
+    "price": 7265.0,
+    "change": 40.0,
+    "change_pct": 0.5536,
+    "volume": 4142.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "CABC",
+    "name": "Sicable C\u00f4te d\u2019Ivoire",
+    "price": 3400.0,
+    "change": -10.0,
+    "change_pct": -0.2933,
+    "volume": 387.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "CBIBF",
+    "name": "Coris Bank International",
+    "price": 16600.0,
+    "change": -100.0,
+    "change_pct": -0.5988,
+    "volume": 960.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "CFAC",
+    "name": "CFAO Motors C\u00f4te d\u2019Ivoire",
+    "price": 1400.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 3848.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "CIEC",
+    "name": "CIE C\u00f4te d\u2019Ivoire",
+    "price": 3345.0,
+    "change": 145.0,
+    "change_pct": 4.5313,
+    "volume": 2258.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "ECOC",
+    "name": "Ecobank C\u00f4te d\u2019Ivoire",
+    "price": 16300.0,
+    "change": 200.0,
+    "change_pct": 1.2422,
+    "volume": 659.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "ETIT",
+    "name": "Ecobank Transnational Inc",
+    "price": 30.0,
+    "change": 1.0,
+    "change_pct": 3.4483,
+    "volume": 1737782.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "FTSC",
+    "name": "Filtisac C\u00f4te d\u2019Ivoire",
+    "price": 2200.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 939.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "LNBB",
+    "name": "Loterie Nationale du B\u00e9nin",
+    "price": 3945.0,
+    "change": -5.0,
+    "change_pct": -0.1266,
+    "volume": 5636.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "NEIC",
+    "name": "NEI-CEDA C\u00f4te d\u2019Ivoire",
+    "price": 1745.0,
+    "change": 30.0,
+    "change_pct": 1.7493,
+    "volume": 8176.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "NSBC",
+    "name": "Nsia Banque C\u00f4te d\u2019Ivoire",
+    "price": 14000.0,
+    "change": -10.0,
+    "change_pct": -0.0714,
+    "volume": 2216.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "NTLC",
+    "name": "Nestle C\u00f4te d\u2019Ivoire",
+    "price": 11700.0,
+    "change": -200.0,
+    "change_pct": -1.6807,
+    "volume": 556.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "ONTBF",
+    "name": "Onatel Burkina Faso",
+    "price": 2775.0,
+    "change": 65.0,
+    "change_pct": 2.3985,
+    "volume": 447.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "ORAC",
+    "name": "Orange C\u00f4te d\u2019Ivoire",
+    "price": 14900.0,
+    "change": -300.0,
+    "change_pct": -1.9737,
+    "volume": 260.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "ORGT",
+    "name": "Oragroup Togo",
+    "price": 2755.0,
+    "change": -220.0,
+    "change_pct": -7.395,
+    "volume": 6423.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "PALC",
+    "name": "Palm C\u00f4te d\u2019Ivoire",
+    "price": 7900.0,
+    "change": 100.0,
+    "change_pct": 1.2821,
+    "volume": 1823.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "PRSC",
+    "name": "Tractafric Motors C\u00f4te d\u2019Ivoire",
+    "price": 3695.0,
+    "change": -5.0,
+    "change_pct": -0.1351,
+    "volume": 1232.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SAFC",
+    "name": "Safca C\u00f4te d\u2019Ivoire",
+    "price": 3500.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 1127.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SCRC",
+    "name": "Sucrivoire C\u00f4te d\u2019Ivoire",
+    "price": 2240.0,
+    "change": 155.0,
+    "change_pct": 7.4341,
+    "volume": 9972.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SDCC",
+    "name": "Sode C\u00f4te d\u2019Ivoire",
+    "price": 8900.0,
+    "change": -100.0,
+    "change_pct": -1.1111,
+    "volume": 1124.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SDSC",
+    "name": "Bollore Transport & Logistics",
+    "price": 1800.0,
+    "change": 115.0,
+    "change_pct": 6.8249,
+    "volume": 12180.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SEMC",
+    "name": "Eviosys Packaging SIEM",
+    "price": 1525.0,
+    "change": 75.0,
+    "change_pct": 5.1724,
+    "volume": 7430.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SGBC",
+    "name": "SGB C\u00f4te d\u2019Ivoire",
+    "price": 33800.0,
+    "change": 400.0,
+    "change_pct": 1.1976,
+    "volume": 750.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SHEC",
+    "name": "Vivo Energy C\u00f4te d\u2019Ivoire",
+    "price": 1895.0,
+    "change": 55.0,
+    "change_pct": 2.9891,
+    "volume": 2043.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SIBC",
+    "name": "Societe Ivoirienne de Banque",
+    "price": 7150.0,
+    "change": 100.0,
+    "change_pct": 1.4184,
+    "volume": 5191.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SICC",
+    "name": "Sicor C\u00f4te d\u2019Ivoire",
+    "price": 4300.0,
+    "change": 15.0,
+    "change_pct": 0.3501,
+    "volume": 2.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SIVC",
+    "name": "Air Liquide C\u00f4te d\u2019Ivoire",
+    "price": 2850.0,
+    "change": 40.0,
+    "change_pct": 1.4235,
+    "volume": 10754.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SLBC",
+    "name": "Solibra C\u00f4te d\u2019Ivoire",
+    "price": 37500.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 154.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SMBC",
+    "name": "SMB C\u00f4te d\u2019Ivoire",
+    "price": 11900.0,
+    "change": 400.0,
+    "change_pct": 3.4783,
+    "volume": 638.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SNTS",
+    "name": "Sonatel Senegal",
+    "price": 28900.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 9737.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SOGC",
+    "name": "Sogb C\u00f4te d\u2019Ivoire",
+    "price": 7400.0,
+    "change": -100.0,
+    "change_pct": -1.3333,
+    "volume": 5728.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "SPHC",
+    "name": "Saph C\u00f4te d\u2019Ivoire",
+    "price": 7100.0,
+    "change": -75.0,
+    "change_pct": -1.0453,
+    "volume": 4483.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "STAC",
+    "name": "Setao C\u00f4te d\u2019Ivoire",
+    "price": 2845.0,
+    "change": -5.0,
+    "change_pct": -0.1754,
+    "volume": 2061.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "STBC",
+    "name": "Sitab C\u00f4te d\u2019Ivoire",
+    "price": 21000.0,
+    "change": 200.0,
+    "change_pct": 0.9615,
+    "volume": 8894.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "TTLC",
+    "name": "Total C\u00f4te d\u2019Ivoire",
+    "price": 2720.0,
+    "change": -20.0,
+    "change_pct": -0.7299,
+    "volume": 6470.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "TTLS",
+    "name": "Total Senegal",
+    "price": 3000.0,
+    "change": -5.0,
+    "change_pct": -0.1664,
+    "volume": 1956.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "UNLC",
+    "name": "Unilever C\u00f4te d\u2019Ivoire",
+    "price": 59000.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 11.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "UNXC",
+    "name": "Uniwax C\u00f4te d\u2019Ivoire",
+    "price": 1815.0,
+    "change": -50.0,
+    "change_pct": -2.681,
+    "volume": 6987.0,
+    "scraped_at": "2026-05-08T15:40:08.718+00:00",
+    "exchange_code": "BRVM"
+  },
+  {
+    "ticker": "CRDB",
+    "name": "CRDB Bank PLC",
+    "price": 2610.0,
+    "change": 130.0,
+    "change_pct": 3.45,
+    "volume": 251907.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "DCB",
+    "name": "DCB Commercial Bank PLC",
+    "price": 600.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 312614.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "DSE",
+    "name": "Dar es Salaam Stock Exchange PLC",
+    "price": 6500.0,
+    "change": -500.0,
+    "change_pct": -7.1429,
+    "volume": 3328.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "EABL",
+    "name": "East African Breweries Limited",
+    "price": 4830.0,
+    "change": 0.0,
+    "change_pct": 1.04,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "JATU",
+    "name": "JATU Limited",
+    "price": 265.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "JHL",
+    "name": "Jubilee Holdings Limited",
+    "price": 8650.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "KA",
+    "name": "Kenya Airways Limited",
+    "price": 125.0,
+    "change": 0.0,
+    "change_pct": -4.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "KCB",
+    "name": "KCB Group PLC",
+    "price": 1760.0,
+    "change": 10.0,
+    "change_pct": 0.57,
+    "volume": 3415.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "MBP",
+    "name": "Mwalimu Commercial Bank PLC",
+    "price": 2300.0,
+    "change": 90.0,
+    "change_pct": 4.0724,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "MCB",
+    "name": "Maendeleo Bank PLC",
+    "price": 1520.0,
+    "change": 80.0,
+    "change_pct": 2.63,
+    "volume": 5940.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "MKCB",
+    "name": "Mkombozi Commercial Bank PLC",
+    "price": 4660.0,
+    "change": 40.0,
+    "change_pct": 0.86,
+    "volume": 3303.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "NICO",
+    "name": "Nico Holdings Limited",
+    "price": 3520.0,
+    "change": -120.0,
+    "change_pct": -2.56,
+    "volume": 19803.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "NMB",
+    "name": "NMB Bank PLC",
+    "price": 12980.0,
+    "change": 220.0,
+    "change_pct": 0.54,
+    "volume": 125332.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "NMG",
+    "name": "Nation Media Group PLC",
+    "price": 265.0,
+    "change": 0.0,
+    "change_pct": 3.77,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "PAL",
+    "name": "Precision Air Services PLC",
+    "price": 445.0,
+    "change": 25.0,
+    "change_pct": 2.25,
+    "volume": 2629.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "SWALA",
+    "name": "Swala Energy Limited",
+    "price": 450.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "SWIS",
+    "name": "SWISSPORT Tanzania PLC",
+    "price": 2910.0,
+    "change": 60.0,
+    "change_pct": -7.9,
+    "volume": 1856.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TBL",
+    "name": "Tanzania Breweries Limited",
+    "price": 10180.0,
+    "change": 120.0,
+    "change_pct": 1.1928,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TCC",
+    "name": "Tanzania Cigarette Company Limited",
+    "price": 12930.0,
+    "change": -100.0,
+    "change_pct": -0.7675,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TCCL",
+    "name": "Tanzania Cigarette Company Limited",
+    "price": 2970.0,
+    "change": -70.0,
+    "change_pct": -2.36,
+    "volume": 6351.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TOL",
+    "name": "TOL Gases Limited",
+    "price": 935.0,
+    "change": 45.0,
+    "change_pct": -3.21,
+    "volume": 2522.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TPCC",
+    "name": "Tanzania Portland Cement Company PLC",
+    "price": 7320.0,
+    "change": 20.0,
+    "change_pct": 0.27,
+    "volume": 1900.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "TTP",
+    "name": "Tanzania Tea Packers Limited",
+    "price": 535.0,
+    "change": 15.0,
+    "change_pct": -6.54,
+    "volume": 776.0,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "USL",
+    "name": "Urafiki Textile Mill Company Limited",
+    "price": 25.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "VODA",
+    "name": "Vodacom Tanzania PLC",
+    "price": 755.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "YETU",
+    "name": "Yetu Microfinance PLC",
+    "price": 510.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": NaN,
+    "scraped_at": "2026-05-09T12:46:22.812+00:00",
+    "exchange_code": "DSE"
+  },
+  {
+    "ticker": "AECI",
+    "name": "AECI Mining Explosives",
+    "price": 128.8,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 4.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ATEL",
+    "name": "Airtel Networks",
+    "price": 175.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 1304.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "BATA",
+    "name": "Zambia Bata Shoe",
+    "price": 9.0,
+    "change": 0.5,
+    "change_pct": 5.8824,
+    "volume": 269.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "BATZ",
+    "name": "British American Tobacco",
+    "price": 12.79,
+    "change": -0.01,
+    "change_pct": -0.0781,
+    "volume": 527.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "CCAF",
+    "name": "CEC Africa (CECA) Investments Ltd",
+    "price": 0.73,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 1721.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "CECZ",
+    "name": "Copperbelt Energy Corporation",
+    "price": 17.24,
+    "change": -0.02,
+    "change_pct": -0.1159,
+    "volume": 5744.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "CHIL",
+    "name": "Chilanga Cement",
+    "price": 69.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 352.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "DCZM",
+    "name": "Dot Com Zambia",
+    "price": 20.42,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 181.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "FARM",
+    "name": "REIZ Preference Shares",
+    "price": 5.8,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "KLRE",
+    "name": "Klapton Reinsurance",
+    "price": 0.35,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 165556.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "MAFS",
+    "name": "Madison Financial Services",
+    "price": 1.81,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "NATB",
+    "name": "National Breweries",
+    "price": 2.86,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 187.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "PUMA",
+    "name": "Puma Energy",
+    "price": 2.96,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 816.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "REIZ",
+    "name": "Real Estate Investments Zambia",
+    "price": 0.09,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 23534.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "SCBL",
+    "name": "Standard Chartered Bank",
+    "price": 1.27,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 8879.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "SHOP",
+    "name": "Shoprite Holdings",
+    "price": 350.0,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZABR",
+    "name": "Zambian Breweries",
+    "price": 6.8,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 2.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZCCM",
+    "name": "ZCCM-Investment Holdings",
+    "price": 160.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 121.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZFCO",
+    "name": "Zambia Forestry & Forest Industries Corp",
+    "price": 6.35,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 5.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZMBF",
+    "name": "Zambeef Products",
+    "price": 2.04,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 227804.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZMFA",
+    "name": "Zambia Metal Fabricators",
+    "price": 54.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 9.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZMRE",
+    "name": "Zambia Reinsurance",
+    "price": 2.73,
+    "change": NaN,
+    "change_pct": NaN,
+    "volume": NaN,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZNCO",
+    "name": "Zambia National Commercial Bank",
+    "price": 9.64,
+    "change": -0.01,
+    "change_pct": -0.1036,
+    "volume": 41786.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  },
+  {
+    "ticker": "ZSUG",
+    "name": "Zambia Sugar",
+    "price": 74.97,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "volume": 192.0,
+    "scraped_at": "2026-05-08T10:55:04.48+00:00",
+    "exchange_code": "LuSE"
+  }
+]

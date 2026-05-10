@@ -1,0 +1,114 @@
+{
+  "success": true,
+  "data": {
+    "gainers": [
+      {
+        "ticker": "OAO",
+        "name": "Oando Plc",
+        "price": 0.24,
+        "change_pct": 55,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      },
+      {
+        "ticker": "BIK",
+        "name": "Brikor Limited",
+        "price": 0.12,
+        "change_pct": 50,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      },
+      {
+        "ticker": "VIS",
+        "name": "Visual International Holdings",
+        "price": 0.03,
+        "change_pct": 33.3333,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      },
+      {
+        "ticker": "MTU",
+        "name": "Mantengu Mining Ltd",
+        "price": 0.36,
+        "change_pct": 20,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      },
+      {
+        "ticker": "MHB",
+        "name": "Mahube Infrastructure Limited",
+        "price": 6,
+        "change_pct": 12.594,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "UACN",
+        "name": "UAC of Nigeria Plc",
+        "price": 171,
+        "change_pct": -10,
+        "exchange": "NGX",
+        "currency": "NGN",
+        "last_updated": "2026-05-08T15:00:01.29+00:00"
+      },
+      {
+        "ticker": "IMG",
+        "name": "Industrial and Medical Gases Nigeria Plc",
+        "price": 42.3,
+        "change_pct": -10,
+        "exchange": "NGX",
+        "currency": "NGN",
+        "last_updated": "2026-05-08T15:00:01.29+00:00"
+      },
+      {
+        "ticker": "ETERNA",
+        "name": "Eterna Plc",
+        "price": 33.55,
+        "change_pct": -9.93,
+        "exchange": "NGX",
+        "currency": "NGN",
+        "last_updated": "2026-05-08T15:00:01.29+00:00"
+      },
+      {
+        "ticker": "LEARNAFRCA",
+        "name": "Learn Africa Plc",
+        "price": 8.2,
+        "change_pct": -9.89,
+        "exchange": "NGX",
+        "currency": "NGN",
+        "last_updated": "2026-05-08T15:00:01.29+00:00"
+      },
+      {
+        "ticker": "SDL",
+        "name": "Southern Palladium Ltd",
+        "price": 19.95,
+        "change_pct": -9.7294,
+        "exchange": "JSE",
+        "currency": "ZAR",
+        "last_updated": "2026-05-08T14:58:26.492+00:00"
+      }
+    ]
+  },
+  "meta": {
+    "exchanges_included": [
+      "DSE",
+      "NSE",
+      "GSE",
+      "BRVM",
+      "NGX",
+      "JSE",
+      "LUSE"
+    ],
+    "updated_at": "2026-05-09T22:49:54.588Z",
+    "data_freshness": "30_minutes",
+    "note": "The only pan-African movers endpoint. Prices in local currencies.",
+    "source": "mansa_api"
+  }
+}

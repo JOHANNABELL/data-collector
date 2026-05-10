@@ -216,6 +216,8 @@ class MacroIndicator(Base, TimestampMixin):
     indicator_name: Mapped[Optional[str]] = mapped_column(String(200))
     value: Mapped[Optional[Decimal]] = mapped_column(Numeric(30, 6))
     value_normalized: Mapped[Optional[Decimal]] = mapped_column(Numeric(20, 8))
+    yoy_change: Mapped[Optional[Decimal]] = mapped_column(Numeric(12, 6))
+    mom_change: Mapped[Optional[Decimal]] = mapped_column(Numeric(12, 6))
     unit: Mapped[Optional[str]] = mapped_column(String(50))
     unit_multiplier: Mapped[Optional[str]] = mapped_column(String(20))
     frequency: Mapped[Optional[str]] = mapped_column(String(10))
@@ -243,7 +245,7 @@ class WbRevision(Base, TimestampMixin):
     pct_change: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
 
 
-# ─── TABLE 10 : financial_statements ─────────────────────────────
+# ─── TABLE 11 : financial_statements ─────────────────────────────
 class FinancialStatement(Base, TimestampMixin):
     """États financiers consolidés (income, balance, cashflow)."""
     __tablename__ = "financial_statements"
@@ -353,6 +355,9 @@ class WbDocument(Base, TimestampMixin):
     publication_date: Mapped[Optional[datetime.date]] = mapped_column(Date)
     pdf_url: Mapped[Optional[str]] = mapped_column(String(1000))
     countries: Mapped[Optional[str]] = mapped_column(String(500))
+    abstract: Mapped[Optional[str]] = mapped_column(Text)
+    content_text: Mapped[Optional[str]] = mapped_column(Text)
+    file_path: Mapped[Optional[str]] = mapped_column(String(500))
     language: Mapped[Optional[str]] = mapped_column(String(10))
     topics: Mapped[Optional[str]] = mapped_column(Text)
     collected_at: Mapped[datetime.datetime] = mapped_column(
@@ -381,6 +386,169 @@ class DataCollectionLog(Base, TimestampMixin):
 
 
 
+# ─── TABLE 15 : oil_prices (hypertable) ───────────────────────────
+class OilPrice(Base):
+    """Prix des commodités énergétiques et métaux précieux."""
+    __tablename__ = "oil_prices"
+
+    date: Mapped[datetime.date] = mapped_column(Date, primary_key=True, nullable=False)
+    brent_usd: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
+    wti_usd: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
+    nat_gas_usd: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
+    gold_usd: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
+    source: Mapped[str] = mapped_column(String(50), default="openbb_yfinance")
+    collected_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+# ─── TABLE 16 : market_sentiment (hypertable) ──────────────────────
+class MarketSentiment(Base):
+    """Sentiment de marché et aversion au risque."""
+    __tablename__ = "market_sentiment"
+
+    date: Mapped[datetime.date] = mapped_column(Date, primary_key=True, nullable=False)
+    vix: Mapped[Optional[Decimal]] = mapped_column(Numeric(8, 4))
+    vix_change: Mapped[Optional[Decimal]] = mapped_column(Numeric(8, 4))
+    em_spread_bps: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 4))
+    source: Mapped[Optional[str]] = mapped_column(String(50))
+    collected_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+# ─── TABLE 17 : central_bank_rates (hypertable) ─────────────────────
+class CentralBankRate(Base):
+    """Taux directeurs des banques centrales."""
+    __tablename__ = "central_bank_rates"
+
+    date: Mapped[datetime.date] = mapped_column(Date, primary_key=True, nullable=False)
+    country_iso3: Mapped[str] = mapped_column(String(3), primary_key=True, nullable=False)
+    rate_type: Mapped[str] = mapped_column(String(30), primary_key=True, default="policy")
+    rate_value: Mapped[Decimal] = mapped_column(Numeric(8, 4), nullable=False)
+    decision_type: Mapped[Optional[str]] = mapped_column(String(10)) # hike, cut, hold
+    source: Mapped[Optional[str]] = mapped_column(String(50))
+    collected_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+# ─── TABLE 18 : market_events ──────────────────────────────────────
+class MarketEvent(Base):
+    """Événements de marché majeurs et chocs exogènes."""
+    __tablename__ = "market_events"
+
+    id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
+    event_date: Mapped[datetime.date] = mapped_column(Date, nullable=False)
+    country_iso3: Mapped[str] = mapped_column(String(3), nullable=False)
+    event_type: Mapped[str] = mapped_column(String(50), nullable=False)
+    severity: Mapped[int] = mapped_column(Integer) # 1-5
+    description: Mapped[Optional[str]] = mapped_column(Text)
+    affected_symbols: Mapped[Optional[str]] = mapped_column(String(500)) # JSON string
+    impact_forex: Mapped[bool] = mapped_column(Boolean, default=False)
+    impact_equity: Mapped[bool] = mapped_column(Boolean, default=False)
+    source_url: Mapped[Optional[str]] = mapped_column(Text)
+    auto_detected: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+# ─── TABLE 19 : backfill_status ────────────────────────────────────
+class BackfillStatus(Base):
+    """Suivi du backfill historique Mansa Markets."""
+    __tablename__ = "backfill_status"
+
+    ticker: Mapped[str] = mapped_column(String(50), primary_key=True)
+    exchange: Mapped[str] = mapped_column(String(20), primary_key=True)
+    source: Mapped[str] = mapped_column(String(50), primary_key=True)
+    from_date: Mapped[Optional[datetime.date]] = mapped_column(Date)
+    to_date: Mapped[Optional[datetime.date]] = mapped_column(Date)
+    records_count: Mapped[Optional[int]] = mapped_column(Integer)
+    completed_at: Mapped[datetime.datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+# ─── TABLE 20 : wb_publication_log ──────────────────────────────────
+class WbPublicationLog(Base):
+    """Log de première parution des données World Bank (anti data leakage)."""
+    __tablename__ = "wb_publication_log"
+
+    indicator_code: Mapped[str] = mapped_column(String(50), primary_key=True)
+    country_iso3: Mapped[str] = mapped_column(String(3), primary_key=True)
+    data_year: Mapped[int] = mapped_column(Integer, primary_key=True)
+    first_seen_date: Mapped[datetime.date] = mapped_column(Date, nullable=False)
+
+
+# ─── TABLE 20 : news_articles (hypertable) ─────────────────────────
+class NewsArticle(Base):
+    """Articles de presse et actualités financières."""
+    __tablename__ = "news_articles"
+
+    id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
+    published_at: Mapped[datetime.datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    
+    source_name: Mapped[str] = mapped_column(String(100), nullable=False)
+    source_tier: Mapped[str] = mapped_column(String(30), nullable=False)
+    
+    title: Mapped[str] = mapped_column(Text, nullable=False)
+    description: Mapped[Optional[str]] = mapped_column(Text)
+    content_snippet: Mapped[Optional[str]] = mapped_column(String(800))
+    url: Mapped[str] = mapped_column(Text, unique=True, nullable=False)
+    language: Mapped[str] = mapped_column(String(5), server_default="en")
+    
+    relevance_score: Mapped[Optional[Decimal]] = mapped_column(Numeric(4, 3))
+    sentiment_score: Mapped[Optional[Decimal]] = mapped_column(Numeric(5, 3))
+    sentiment_label: Mapped[Optional[str]] = mapped_column(String(10))
+    
+    symbols_mentioned: Mapped[Optional[str]] = mapped_column(Text) # JSON string
+    exchanges_mentioned: Mapped[Optional[str]] = mapped_column(Text) # JSON string
+    countries_mentioned: Mapped[Optional[str]] = mapped_column(Text) # JSON string
+    topics: Mapped[Optional[str]] = mapped_column(Text) # JSON string
+    
+    newsdata_ai_tag: Mapped[Optional[str]] = mapped_column(Text)
+    newsdata_sentiment: Mapped[Optional[str]] = mapped_column(String(10))
+    
+    collector_version: Mapped[str] = mapped_column(String(20), server_default="1.0")
+    collected_at: Mapped[datetime.datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    
+    triggered_event_id: Mapped[Optional[int]] = mapped_column(BigInteger, ForeignKey("market_events.id"))
+
+# ─── TABLE 21 : news_sentiment_daily ───────────────────────────────
+class NewsSentimentDaily(Base):
+    """Agrégat quotidien du sentiment par symbole."""
+    __tablename__ = "news_sentiment_daily"
+
+    date: Mapped[datetime.date] = mapped_column(Date, primary_key=True, nullable=False)
+    symbol: Mapped[str] = mapped_column(String(50), primary_key=True, nullable=False)
+    
+    article_count: Mapped[int] = mapped_column(Integer, server_default="0")
+    avg_sentiment: Mapped[Optional[Decimal]] = mapped_column(Numeric(5, 3))
+    positive_count: Mapped[int] = mapped_column(Integer, server_default="0")
+    negative_count: Mapped[int] = mapped_column(Integer, server_default="0")
+    neutral_count: Mapped[int] = mapped_column(Integer, server_default="0")
+    max_relevance: Mapped[Optional[Decimal]] = mapped_column(Numeric(4, 3))
+    dominant_topic: Mapped[Optional[str]] = mapped_column(String(50))
+    computed_at: Mapped[datetime.datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+# ─── TABLE 22 : news_api_usage_log ─────────────────────────────────
+class NewsApiUsageLog(Base):
+    """Suivi de la consommation des crédits API NewsData."""
+    __tablename__ = "news_api_usage_log"
+
+    id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
+    log_date: Mapped[datetime.date] = mapped_column(Date, server_default=func.current_date(), nullable=False)
+    source: Mapped[str] = mapped_column(String(50), nullable=False)
+    endpoint: Mapped[Optional[str]] = mapped_column(String(100))
+    credits_used: Mapped[int] = mapped_column(Integer, server_default="1")
+    articles_fetched: Mapped[int] = mapped_column(Integer, server_default="0")
+    query_params: Mapped[Optional[str]] = mapped_column(Text) # JSON string
+    status_code: Mapped[Optional[int]] = mapped_column(Integer)
+    error_message: Mapped[Optional[str]] = mapped_column(Text)
+    requested_at: Mapped[datetime.datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
 # ═══ INDEX supplémentaires (créés dans la migration Alembic) ═══
 # idx_price_daily_symbol        ON price_daily(symbol)
 # idx_fx_rates_pair             ON fx_rates(base_currency, quote_currency)
@@ -388,3 +556,4 @@ class DataCollectionLog(Base, TimestampMixin):
 # idx_macro_indicator           ON macro_indicators(indicator_code)
 # idx_financial_stmt_symbol     ON financial_statements(symbol)
 # idx_financial_ratios_symbol   ON financial_ratios(symbol)
+# idx_market_events_country     ON market_events(country_iso3, event_date)

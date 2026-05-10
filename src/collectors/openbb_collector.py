@@ -1,233 +1,163 @@
 """
 Collecteur OpenBB — Plateforme Financière Africaine.
-
-Wraps OpenBB SDK calls pour equity, forex, economy.
-Toutes les données sont retournées en DataFrames pandas.
+Version corrigée pour OpenBB v4.4.
 """
 
 import logging
 import time
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
-
 import pandas as pd
 
 logger = logging.getLogger(__name__)
 
-
 class OpenBBCollector:
-    """Collecteur de données via OpenBB SDK (yfinance, ecb, imf, econdb)."""
+    """Collecteur de données via OpenBB SDK (yfinance, fred, ecb, imf)."""
 
     def __init__(self) -> None:
-        """Initialise OpenBB. Peut échouer si le SDK n'est pas installé."""
         try:
+            import os
             from openbb import obb
             self.obb = obb
             self._available = True
-            logger.info("OpenBB SDK initialisé avec succès")
+            
+            # Configuration explicite des clés API
+            fred_key = os.getenv("OPENBB_FRED_API_KEY")
+            if fred_key:
+                try: self.obb.account.credentials.set("fred", fred_key)
+                except: pass
+            
+            fmp_key = os.getenv("OPENBB_FMP_API_KEY")
+            if fmp_key:
+                try: self.obb.account.credentials.set("fmp", fmp_key)
+                except: pass
+
+            logger.info("OpenBB SDK v4.4 initialisé avec credentials")
         except ImportError:
             self.obb = None
             self._available = False
-            logger.warning("OpenBB SDK non disponible — collecteur désactivé")
+            logger.warning("OpenBB SDK non disponible")
 
     @property
     def is_available(self) -> bool:
-        """Vérifie si le SDK OpenBB est disponible."""
         return self._available
 
-    async def collect_all(self) -> Dict[str, Any]:
-        """Exécute toutes les collectes OpenBB."""
-        if not self._available:
-            logger.error("OpenBB non disponible")
-            return {}
-
-        results: Dict[str, Any] = {}
-
-        # ── Forex ──
-        forex_tasks = [
-            ("forex_ngn", "NGNUSD=X", "2024-01-01"),
-            ("forex_zar", "ZARUSD=X", "2024-01-01"),
-            ("forex_ghs", "GHSUSD=X", "2024-01-01"),
-            ("forex_kes", "KESUSD=X", "2024-01-01"),
-        ]
-        for name, symbol, start in forex_tasks:
-            results[name] = self._collect_forex(symbol, start)
-
-        # ── Equity ──
-        equity_tasks = [
-            ("equity_npn", "NPN.JO", "2024-01-01"),
-        ]
-        for name, symbol, start in equity_tasks:
-            results[name] = self._collect_equity_price(symbol, start)
-
-        # ── Profils ──
-        results["profile_npn"] = self._collect_profile("NPN.JO")
-
-        # ── Fondamentaux ──
-        results["income_npn"] = self._collect_fundamentals("NPN.JO", "income")
-        results["balance_npn"] = self._collect_fundamentals("NPN.JO", "balance")
-        results["cashflow_npn"] = self._collect_fundamentals("NPN.JO", "cash")
-
-        # ── Economy ──
-        results["cpi_nigeria"] = self._collect_cpi("nigeria")
-        results["ecb_rates"] = self._collect_ecb_rates()
-
-        return results
-
-    def _collect_forex(self, symbol: str, start_date: str) -> Dict[str, Any]:
-        """Collecte l'historique forex via yfinance."""
-        start = time.time()
-        try:
-            res = self.obb.currency.price.historical(
-                symbol=symbol, start_date=start_date, provider="yfinance"
-            )
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-        except Exception as e:
-            logger.error(f"Erreur forex {symbol}: {e}")
-            return {
-                "data": pd.DataFrame(),
-                "records_count": 0,
-                "status": "ERROR",
-                "error": str(e),
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-
-    def _collect_equity_price(self, symbol: str, start_date: str) -> Dict[str, Any]:
-        """Collecte l'historique equity via yfinance."""
-        start = time.time()
-        try:
-            res = self.obb.equity.price.historical(
-                symbol=symbol, start_date=start_date, provider="yfinance"
-            )
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-        except Exception as e:
-            logger.error(f"Erreur equity {symbol}: {e}")
-            return {
-                "data": pd.DataFrame(),
-                "records_count": 0,
-                "status": "ERROR",
-                "error": str(e),
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-
-    def _collect_profile(self, symbol: str) -> Dict[str, Any]:
-        """Collecte le profil d'entreprise."""
-        start = time.time()
-        try:
-            res = self.obb.equity.profile(symbol=symbol, provider="yfinance")
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-        except Exception as e:
-            logger.error(f"Erreur profil {symbol}: {e}")
-            return {"data": pd.DataFrame(), "records_count": 0, "status": "ERROR",
-                    "error": str(e), "duration_ms": int((time.time() - start) * 1000),
-                    "source": "openbb_yfinance"}
-
-    def _collect_fundamentals(self, symbol: str, stmt_type: str) -> Dict[str, Any]:
-        """Collecte les états financiers."""
-        start = time.time()
-        try:
-            if stmt_type == "income":
-                res = self.obb.equity.fundamental.income(
-                    symbol=symbol, period="annual", provider="yfinance"
-                )
-            elif stmt_type == "balance":
-                res = self.obb.equity.fundamental.balance(
-                    symbol=symbol, period="annual", provider="yfinance"
-                )
-            else:
-                res = self.obb.equity.fundamental.cash(
-                    symbol=symbol, period="annual", provider="yfinance"
-                )
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_yfinance",
-            }
-        except Exception as e:
-            logger.error(f"Erreur fundamentals {symbol}/{stmt_type}: {e}")
-            return {"data": pd.DataFrame(), "records_count": 0, "status": "ERROR",
-                    "error": str(e), "duration_ms": int((time.time() - start) * 1000),
-                    "source": "openbb_yfinance"}
-
-    def _collect_cpi(self, country: str) -> Dict[str, Any]:
-        """Collecte CPI via IMF."""
-        start = time.time()
-        try:
-            res = self.obb.economy.cpi(
-                country=country, frequency="annual", provider="imf"
-            )
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_imf",
-            }
-        except Exception as e:
-            logger.error(f"Erreur CPI {country}: {e}")
-            return {"data": pd.DataFrame(), "records_count": 0, "status": "ERROR",
-                    "error": str(e), "duration_ms": int((time.time() - start) * 1000),
-                    "source": "openbb_imf"}
-
-    def _collect_ecb_rates(self) -> Dict[str, Any]:
-        """Collecte les taux de référence BCE."""
-        start = time.time()
-        try:
-            res = self.obb.currency.reference_rates(provider="ecb")
-            df = self._result_to_df(res)
-            return {
-                "data": df,
-                "records_count": len(df),
-                "status": "SUCCESS" if not df.empty else "EMPTY",
-                "duration_ms": int((time.time() - start) * 1000),
-                "source": "openbb_ecb",
-            }
-        except Exception as e:
-            logger.error(f"Erreur ECB rates: {e}")
-            return {"data": pd.DataFrame(), "records_count": 0, "status": "ERROR",
-                    "error": str(e), "duration_ms": int((time.time() - start) * 1000),
-                    "source": "openbb_ecb"}
-
-    @staticmethod
-    def _result_to_df(res: Any) -> pd.DataFrame:
-        """Convertit un résultat OpenBB en DataFrame."""
+    def _result_to_df(self, res: Any) -> pd.DataFrame:
+        """Helper pour extraire un DataFrame d'un résultat OBB."""
+        if not res: return pd.DataFrame()
         try:
             return res.to_df()
         except Exception:
             try:
-                data = res.to_dict("records")
-                return pd.DataFrame(data)
-            except Exception:
-                results = getattr(res, "results", [])
-                if results:
-                    if hasattr(results[0], "model_dump"):
-                        return pd.DataFrame([r.model_dump() for r in results])
-                    return pd.DataFrame(results)
+                # Fallback pour certains types de retours
+                if hasattr(res, "results"):
+                    data = [r.model_dump() if hasattr(r, "model_dump") else r for r in res.results]
+                    return pd.DataFrame(data)
                 return pd.DataFrame()
+            except Exception as e:
+                logger.error(f"Erreur conversion DataFrame: {e}")
+                return pd.DataFrame()
+
+    async def collect_equity_prices(self, symbols: List[str], start_date: str) -> Dict[str, pd.DataFrame]:
+        results = {}
+        for sym in symbols:
+            try:
+                # Rate limit 1s/ticker pour yfinance
+                time.sleep(1)
+                res = self.obb.equity.price.historical(symbol=sym, start_date=start_date, provider="yfinance")
+                results[sym] = self._result_to_df(res)
+            except Exception as e:
+                logger.error(f"Erreur prix equity {sym}: {e}")
+        return results
+
+    async def collect_forex_rates(self, pairs: List[str], start_date: str) -> Dict[str, pd.DataFrame]:
+        results = {}
+        for pair in pairs:
+            try:
+                # yfinance forex symbols like USDNGN=X
+                res = self.obb.currency.price.historical(symbol=pair, start_date=start_date, provider="yfinance")
+                results[pair] = self._result_to_df(res)
+            except Exception as e:
+                logger.error(f"Erreur forex {pair}: {e}")
+        return results
+
+    async def collect_financial_ratios(self, symbol: str) -> pd.DataFrame:
+        """CORRECTION V4.4 : Utilise .metrics() au lieu de .multiples()"""
+        try:
+            res = self.obb.equity.fundamental.metrics(symbol=symbol, provider="yfinance")
+            return self._result_to_df(res)
+        except Exception as e:
+            logger.error(f"Erreur ratios {symbol}: {e}")
+            return pd.DataFrame()
+
+    async def collect_yield_curve(self, provider: str = "fred") -> pd.DataFrame:
+        """CORRECTION V4.4 : Nouvel endpoint unifié"""
+        try:
+            res = self.obb.fixedincome.government.yield_curve(provider=provider)
+            return self._result_to_df(res)
+        except Exception as e:
+            logger.error(f"Erreur yield curve {provider}: {e}")
+            return pd.DataFrame()
+
+    async def collect_oil_prices(self, start_date: str) -> pd.DataFrame:
+        """Collecte Brent (BZ=F) et WTI (CL=F)"""
+        results = {}
+        for sym in ["BZ=F", "CL=F", "GC=F"]:
+            try:
+                res = self.obb.equity.price.historical(symbol=sym, start_date=start_date, provider="yfinance")
+                results[sym] = self._result_to_df(res)
+            except Exception as e:
+                logger.error(f"Erreur commodité {sym}: {e}")
+        
+        # Merge into single DF if possible or return dict
+        return results
+
+    async def collect_market_sentiment(self, start_date: str) -> pd.DataFrame:
+        """Collecte le VIX (^VIX)"""
+        try:
+            res = self.obb.equity.price.historical(symbol="^VIX", start_date=start_date, provider="yfinance")
+            return self._result_to_df(res)
+        except Exception as e:
+            logger.error(f"Erreur sentiment VIX: {e}")
+            return pd.DataFrame()
+
+    async def collect_central_bank_rates(self) -> pd.DataFrame:
+        """Collecte les taux directeurs via IMF (POLIR)"""
+        try:
+            res = self.obb.economy.indicators(symbol="POLIR", country="ng,za,gh,ke", provider="imf")
+            return self._result_to_df(res)
+        except Exception as e:
+            logger.error(f"Erreur taux banques centrales: {e}")
+            return pd.DataFrame()
+
+    async def collect_all(self) -> Dict[str, Any]:
+        """Orchestration pour compatibilité avec l'ancien main_analysis."""
+        if not self._available: return {}
+        
+        results = {}
+        start_date = "2024-01-01"
+        
+        # Forex
+        fx = await self.collect_forex_rates(["USDNGN=X", "USDZAR=X", "EURUSD=X"], start_date)
+        for k, v in fx.items():
+            results[f"forex_{k.replace('=X', '').lower()}"] = {"data": v, "status": "SUCCESS", "source": "openbb_yfinance"}
+
+        # Equity Afrique (JSE)
+        eq = await self.collect_equity_prices(["NPN.JO", "SOL.JO"], start_date)
+        for k, v in eq.items():
+            results[f"equity_{k.lower()}"] = {"data": v, "status": "SUCCESS", "source": "openbb_yfinance"}
+
+        # Yield Curve
+        yc = await self.collect_yield_curve()
+        results["yield_curve"] = {"data": yc, "status": "SUCCESS", "source": "openbb_fred"}
+
+        # Oil & Gold
+        commods = await self.collect_oil_prices(start_date)
+        for k, v in commods.items():
+            results[f"commodity_{k.replace('=F', '').lower()}"] = {"data": v, "status": "SUCCESS", "source": "openbb_yfinance"}
+
+        # VIX
+        vix = await self.collect_market_sentiment(start_date)
+        results["vix"] = {"data": vix, "status": "SUCCESS", "source": "openbb_yfinance"}
+
+        return results

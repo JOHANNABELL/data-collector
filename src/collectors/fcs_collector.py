@@ -10,6 +10,7 @@ import time
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
+import asyncio
 import httpx
 
 logger = logging.getLogger(__name__)
@@ -76,6 +77,9 @@ class FCSCollector:
 
         async with httpx.AsyncClient(timeout=REQUEST_TIMEOUT) as client:
             for route in self.ROUTES:
+                # Respecter le rate limit
+                await asyncio.sleep(1.0)
+                
                 route_name = route["name"]
                 started_at = datetime.now(timezone.utc)
                 start_time = time.time()
